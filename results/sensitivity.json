@@ -1,0 +1,62 @@
+{
+  "par_seuil": [
+    {
+      "seuil_minutes": 10,
+      "taux_couverture_demande": 0.8058
+    },
+    {
+      "seuil_minutes": 15,
+      "taux_couverture_demande": 0.8264
+    },
+    {
+      "seuil_minutes": 20,
+      "taux_couverture_demande": 0.8725
+    },
+    {
+      "seuil_minutes": 30,
+      "taux_couverture_demande": 0.9635
+    },
+    {
+      "seuil_minutes": 45,
+      "taux_couverture_demande": 1.0
+    }
+  ],
+  "par_nombre_sites": [
+    {
+      "max_sites": 0,
+      "taux_couverture_demande": 0.7803
+    },
+    {
+      "max_sites": 1,
+      "taux_couverture_demande": 0.8095
+    },
+    {
+      "max_sites": 2,
+      "taux_couverture_demande": 0.831
+    },
+    {
+      "max_sites": 3,
+      "taux_couverture_demande": 0.8519
+    },
+    {
+      "max_sites": 4,
+      "taux_couverture_demande": 0.8725
+    },
+    {
+      "max_sites": 5,
+      "taux_couverture_demande": 0.8915
+    },
+    {
+      "max_sites": 6,
+      "taux_couverture_demande": 0.9097
+    },
+    {
+      "max_sites": 7,
+      "taux_couverture_demande": 0.9269
+    },
+    {
+      "max_sites": 8,
+      "taux_couverture_demande": 0.9431
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+province,commune,nom,categorie,source
+Chefchaouen,Chefchaouen,Mohamed V,HP,Hôpitaux 2024
+Chefchaouen,Chefchaouen,El Haouta,CSU-1,ESSP 2025
+Chefchaouen,Chefchaouen,Bab El Ain,CSU-1,ESSP 2025
+Chefchaouen,Chefchaouen,Ain El Houzi,CSU-1,ESSP 2025
+Chefchaouen,Chefchaouen,Gharouzime,CSU-1,ESSP 2025
+Chefchaouen,Chefchaouen,Chafchaouen,CRSR,ESSP 2025
+Chefchaouen,Chefchaouen,Ain el houzi,CDTMR,ESSP 2025
+Chefchaouen,Tamorot,Tamorot,CSR-2,ESSP 2025
+Chefchaouen,Tamorot,Maouassif,DR,ESSP 2025
+Chefchaouen,Tamorot,Hadaka,DR,ESSP 2025
+Chefchaouen,Bab Berred,Bab Berred,CSR-2,ESSP 2025
+Chefchaouen,Bab Berred,Laanacer,DR,ESSP 2025
+Chefchaouen,Iounane,Iounane,CSR-1,ESSP 2025
+Chefchaouen,Iounane,Aaloui,DR,ESSP 2025
+Chefchaouen,Bni Faghloum,Doukala,CSR-2,ESSP 2025
+Chefchaouen,Fifi,Fifi,CSR-2,ESSP 2025
+Chefchaouen,Fifi,Bni Yarzine,DR,ESSP 2025
+Chefchaouen,Laghdir,Souk Lhad,CSR-1,ESSP 2025
+Chefchaouen,Laghdir,Aghran Kadi,DR,ESSP 2025
+Chefchaouen,Tanaqoub,Tanaqoub,CSR-2,ESSP 2025
+Chefchaouen,Tanaqoub,Zaouite S. Youssef,DR,ESSP 2025
+Chefchaouen,Bab Taza,Bab Taza,CSR-2,ESSP 2025
+Chefchaouen,Bab Taza,Magou,DR,ESSP 2025
+Chefchaouen,Bab Taza,khezana,DR,ESSP 2025
+Chefchaouen,Bni Darkoul,Bni Darkoul,CSR-2,ESSP 2025
+Chefchaouen,Bni Darkoul,Chrafat,DR,ESSP 2025
+Chefchaouen,Bni Salah,Barkok,CSR-1,ESSP 2025
+Chefchaouen,Derdara,Derdara,CSR-1,ESSP 2025
+Chefchaouen,Mansoura,Mansoura,CSR-1,ESSP 2025
+Chefchaouen,Mansoura,Aydi,DR,ESSP 2025
+Chefchaouen,Oued Malha,Malha,CSR-1,ESSP 2025
+Chefchaouen,Bni Ahmed Cherqia,Bni Ahmed,CSR-2,ESSP 2025
+Chefchaouen,Bni Ahmed Gharbia,Ksibat,CSR-1,ESSP 2025
+Chefchaouen,Bni Ahmed Gharbia,Bni Mizar,DR,ESSP 2025
+Chefchaouen,Talambote,Talambot,CSR-2,ESSP 2025
+Chefchaouen,Talambote,Kalaa,DR,ESSP 2025
+Chefchaouen,Bni Bouzra,Bou Ahmed,CSR-1,ESSP 2025
+Chefchaouen,Bni Bouzra,Anaray,DR,ESSP 2025
+Chefchaouen,Steha,Steha,CSR-2,ESSP 2025
+Chefchaouen,Tassift,Tasift,CSR-1,ESSP 2025
+Chefchaouen,Tizgane,Kaa Assrass,CSR-2,ESSP 2025
+Chefchaouen,Tizgane,Targha,DR,ESSP 2025
+Chefchaouen,Bni Rzine,Bni Rzine,CSR-2,ESSP 2025
+Chefchaouen,Bni Rzine,Azaghar,DR,ESSP 2025
+Chefchaouen,Bni Rzine,Aoufas,DR,ESSP 2025
+Chefchaouen,Bni Smih,Bni Smih,CSR-1,ESSP 2025
+Chefchaouen,Bni Smih,Boumazigh,DR,ESSP 2025
+Chefchaouen,Amtar,Amtar,CSR-1,ESSP 2025
+Chefchaouen,M'Tioua,Jabha,CSR-2,ESSP 2025
+Chefchaouen,M'Tioua,Taglit,DR,ESSP 2025
+Chefchaouen,Ouaouzgane,Ouaouzgane,CSR-2,ESSP 2025
+Chefchaouen,Ouaouzgane,Aguersif,DR,ESSP 2025
+Chefchaouen,Bni Selmane,Medieq,DR,ESSP 2025
+Chefchaouen,Bni Selmane,Assifane,CSR-2,ESSP 2025
+Chefchaouen,Bni Selmane,Khmis Louta,DR,ESSP 2025
+Chefchaouen,Bni Mansour,Ain Lahjar,CSR-2,ESSP 2025
+Ouezzane,Ouezzane,Abou Kacem Zahraoui,HP,Hôpitaux 2024
+Ouezzane,Ouezzane,Al Massira,CSU-1,ESSP 2025
+Ouezzane,Ouezzane,S.Ahmed Bouhediane,CSU-2,ESSP 2025
+Ouezzane,Ouezzane,My Thami,CSU-1,ESSP 2025
+Ouezzane,Ouezzane,My Abdelleh Chrif,CSU-1,ESSP 2025
+Ouezzane,Ouezzane,Bouhlal,CSU-1,ESSP 2025
+Ouezzane,Ouezzane,9 Juillet,CSU-1,ESSP 2025
+Ouezzane,Masmouda,Masmouda,CSR-2,ESSP 2025
+Ouezzane,Masmouda,Fersiou,DR,ESSP 2025
+Ouezzane,Mzefroune,Mzefroune,CSR-1,ESSP 2025
+Ouezzane,Sidi Redouane,Tmalous,DR,ESSP 2025
+Ouezzane,Sidi Redouane,Sidi Redouane,CSR-2,ESSP 2025
+Ouezzane,Sidi Redouane,Zouakine,DR,ESSP 2025
+Ouezzane,Bni Quolla,Bni Quolla,CSR-1,ESSP 2025
+Ouezzane,Bni Quolla,Rmila,DR,ESSP 2025
+Ouezzane,Asjen,Asjen,CSR-1,ESSP 2025
+Ouezzane,Asjen,Amezou,DR,ESSP 2025
+Ouezzane,Asjen,Zaytouna,DR,ESSP 2025
+Ouezzane,Brikcha,Brikcha,CSR-2,ESSP 2025
+Ouezzane,Brikcha,Jabriene (Ferha),DR,ESSP 2025
+Ouezzane,Aïn Beida,Ain Beida,CSR-1,ESSP 2025
+Ouezzane,Aïn Beida,Bni Routen,DR,ESSP 2025
+Ouezzane,Moqrissat,Moqrissat,CSR-2,ESSP 2025
+Ouezzane,Moqrissat,Asserdoune,DR,ESSP 2025
+Ouezzane,Zoumi,Zoumi,CSR-2,ESSP 2025
+Ouezzane,Zoumi,Hamrya,DR,ESSP 2025
+Ouezzane,Zoumi,Johra,DR,ESSP 2025
+Ouezzane,Kalaat Bouqorra,Bouqorra,CSR-2,ESSP 2025
+Ouezzane,Kalaat Bouqorra,Bni Kaoulech,DR,ESSP 2025
+Ouezzane,Lamjaara,Ain Dorrij,CSR-2,ESSP 2025
+Ouezzane,Lamjaara,Lmghessel,DR,ESSP 2025
+Ouezzane,Ouannana,Ouanana,CSR-1,ESSP 2025
+Ouezzane,Ouannana,Ouled Bder,CSR-1,ESSP 2025
+Ouezzane,Ouannana,Fraoua,DR,ESSP 2025
+Ouezzane,Sidi Ahmed Cherif,Sidi Ahmed Cherif,CSR-1,ESSP 2025
+Ouezzane,Sidi Bousber,Sidi Bousber,CSR-2,ESSP 2025
+Ouezzane,Sidi Bousber,Mesker,DR,ESSP 2025
+Ouezzane,Teroual,Teroual,CSR-2,ESSP 2025
+Ouezzane,Teroual,Lalla Aicha,DR,ESSP 2025
+Ouezzane,Zghira,Mestitef,DR,ESSP 2025
+Ouezzane,Zghira,Zghira,CSR-2,ESSP 2025

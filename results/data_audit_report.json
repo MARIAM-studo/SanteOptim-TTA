@@ -1,0 +1,398 @@
+{
+  "project": "SanteOptim-TTA",
+  "csv_files": [
+    {
+      "path": "data/external/chefchaouen_communes_rgph2024.csv",
+      "data_status": "observed_secondary_source",
+      "rows": 28,
+      "columns": 3,
+      "column_names": [
+        "commune",
+        "type_commune",
+        "population_2024"
+      ],
+      "dtypes": {
+        "commune": "str",
+        "type_commune": "str",
+        "population_2024": "int64"
+      },
+      "missing_by_column": {},
+      "missing_cells": 0,
+      "duplicate_full_rows": 0,
+      "duplicate_keys": {},
+      "negative_numeric_counts": {}
+    },
+    {
+      "path": "data/external/ouezzane_communes_rgph2024.csv",
+      "data_status": "observed_secondary_source",
+      "rows": 17,
+      "columns": 4,
+      "column_names": [
+        "commune",
+        "type_commune",
+        "population_2014",
+        "population_2024"
+      ],
+      "dtypes": {
+        "commune": "str",
+        "type_commune": "str",
+        "population_2014": "int64",
+        "population_2024": "int64"
+      },
+      "missing_by_column": {},
+      "missing_cells": 0,
+      "duplicate_full_rows": 0,
+      "duplicate_keys": {},
+      "negative_numeric_counts": {}
+    },
+    {
+      "path": "data/external/communes_coordonnees_wikidata.csv",
+      "data_status": "observed_source_wikidata",
+      "rows": 45,
+      "columns": 6,
+      "column_names": [
+        "commune",
+        "province",
+        "wikidata_id",
+        "lon",
+        "lat",
+        "remarque"
+      ],
+      "dtypes": {
+        "commune": "str",
+        "province": "str",
+        "wikidata_id": "str",
+        "lon": "float64",
+        "lat": "float64",
+        "remarque": "str"
+      },
+      "missing_by_column": {
+        "remarque": 42
+      },
+      "missing_cells": 42,
+      "duplicate_full_rows": 0,
+      "duplicate_keys": {},
+      "negative_numeric_counts": {
+        "lon": 45
+      }
+    },
+    {
+      "path": "data/external/hcp_pauvrete_multidim_2024_communes.csv",
+      "data_status": "observed_official_hcp_source",
+      "rows": 47,
+      "columns": 18,
+      "column_names": [
+        "libelle",
+        "code",
+        "niveau",
+        "annee",
+        "ipm",
+        "taux_pauvrete_pct",
+        "intensite_pct",
+        "taux_vulnerabilite_pct",
+        "priv_mortalite_infantile",
+        "priv_handicap",
+        "priv_scolarisation_enfants",
+        "priv_annees_scolarite",
+        "priv_electricite",
+        "priv_eau",
+        "priv_assainissement",
+        "priv_logement",
+        "priv_mode_cuisson",
+        "priv_actifs"
+      ],
+      "dtypes": {
+        "libelle": "str",
+        "code": "int64",
+        "niveau": "str",
+        "annee": "int64",
+        "ipm": "float64",
+        "taux_pauvrete_pct": "float64",
+        "intensite_pct": "float64",
+        "taux_vulnerabilite_pct": "float64",
+        "priv_mortalite_infantile": "float64",
+        "priv_handicap": "float64",
+        "priv_scolarisation_enfants": "float64",
+        "priv_annees_scolarite": "float64",
+        "priv_electricite": "float64",
+        "priv_eau": "float64",
+        "priv_assainissement": "float64",
+        "priv_logement": "float64",
+        "priv_mode_cuisson": "float64",
+        "priv_actifs": "float64"
+      },
+      "missing_by_column": {},
+      "missing_cells": 0,
+      "duplicate_full_rows": 0,
+      "duplicate_keys": {},
+      "negative_numeric_counts": {}
+    },
+    {
+      "path": "data/external/etablissements_sante_essp2025_hopitaux2024.csv",
+      "data_status": "observed_msps_source",
+      "rows": 97,
+      "columns": 5,
+      "column_names": [
+        "province",
+        "commune",
+        "nom",
+        "categorie",
+        "source"
+      ],
+      "dtypes": {
+        "province": "str",
+        "commune": "str",
+        "nom": "str",
+        "categorie": "str",
+        "source": "str"
+      },
+      "missing_by_column": {},
+      "missing_cells": 0,
+      "duplicate_full_rows": 0,
+      "duplicate_keys": {
+        "commune": 52
+      },
+      "negative_numeric_counts": {}
+    },
+    {
+      "path": "data/processed/zones.csv",
+      "data_status": "observed_plus_calculated_plus_hypothetical",
+      "rows": 45,
+      "columns": 20,
+      "column_names": [
+        "zone_id",
+        "zone_name",
+        "province",
+        "zone_type",
+        "population",
+        "lon",
+        "lat",
+        "x_km",
+        "y_km",
+        "wikidata_id",
+        "ipm",
+        "taux_pauvrete_pct",
+        "taux_vulnerabilite_pct",
+        "priv_eau",
+        "priv_annees_scolarite",
+        "ivs_demo",
+        "demande_simulee",
+        "vitesse_moy_kmh",
+        "facteur_detour",
+        "data_status"
+      ],
+      "dtypes": {
+        "zone_id": "str",
+        "zone_name": "str",
+        "province": "str",
+        "zone_type": "str",
+        "population": "int64",
+        "lon": "float64",
+        "lat": "float64",
+        "x_km": "float64",
+        "y_km": "float64",
+        "wikidata_id": "str",
+        "ipm": "float64",
+        "taux_pauvrete_pct": "float64",
+        "taux_vulnerabilite_pct": "float64",
+        "priv_eau": "float64",
+        "priv_annees_scolarite": "float64",
+        "ivs_demo": "float64",
+        "demande_simulee": "int64",
+        "vitesse_moy_kmh": "int64",
+        "facteur_detour": "float64",
+        "data_status": "str"
+      },
+      "missing_by_column": {},
+      "missing_cells": 0,
+      "duplicate_full_rows": 0,
+      "duplicate_keys": {},
+      "negative_numeric_counts": {
+        "lon": 45,
+        "x_km": 7
+      }
+    },
+    {
+      "path": "data/processed/sites.csv",
+      "data_status": "observed_facilities_plus_hypothetical_upgrades",
+      "rows": 45,
+      "columns": 13,
+      "column_names": [
+        "site_id",
+        "site_name",
+        "statut",
+        "type_site",
+        "capacite_annuelle",
+        "cout_installation_mmad",
+        "data_status",
+        "x_km",
+        "y_km",
+        "lon",
+        "lat",
+        "commune",
+        "province"
+      ],
+      "dtypes": {
+        "site_id": "str",
+        "site_name": "str",
+        "statut": "str",
+        "type_site": "str",
+        "capacite_annuelle": "int64",
+        "cout_installation_mmad": "float64",
+        "data_status": "str",
+        "x_km": "float64",
+        "y_km": "float64",
+        "lon": "float64",
+        "lat": "float64",
+        "commune": "str",
+        "province": "str"
+      },
+      "missing_by_column": {},
+      "missing_cells": 0,
+      "duplicate_full_rows": 0,
+      "duplicate_keys": {},
+      "negative_numeric_counts": {
+        "x_km": 7,
+        "lon": 45
+      }
+    },
+    {
+      "path": "data/processed/distances.csv",
+      "data_status": "calculated_from_coordinates_and_assumed_speeds",
+      "rows": 2025,
+      "columns": 5,
+      "column_names": [
+        "zone_id",
+        "site_id",
+        "distance_km",
+        "temps_min",
+        "data_status"
+      ],
+      "dtypes": {
+        "zone_id": "str",
+        "site_id": "str",
+        "distance_km": "float64",
+        "temps_min": "float64",
+        "data_status": "str"
+      },
+      "missing_by_column": {},
+      "missing_cells": 0,
+      "duplicate_full_rows": 0,
+      "duplicate_keys": {
+        "zone_id": 1980,
+        "site_id": 1980
+      },
+      "negative_numeric_counts": {}
+    },
+    {
+      "path": "data/processed/scenarios.csv",
+      "data_status": "hypothetical_scenarios",
+      "rows": 3,
+      "columns": 7,
+      "column_names": [
+        "scenario_id",
+        "nom",
+        "budget_mmad",
+        "max_sites",
+        "seuil_minutes",
+        "inclure_existants",
+        "description"
+      ],
+      "dtypes": {
+        "scenario_id": "str",
+        "nom": "str",
+        "budget_mmad": "int64",
+        "max_sites": "int64",
+        "seuil_minutes": "int64",
+        "inclure_existants": "bool",
+        "description": "str"
+      },
+      "missing_by_column": {},
+      "missing_cells": 0,
+      "duplicate_full_rows": 0,
+      "duplicate_keys": {},
+      "negative_numeric_counts": {}
+    },
+    {
+      "path": "data/processed/rgph2024_commune_demographics.csv",
+      "data_status": "official_hcp_rgph2024_derived_commune_table",
+      "rows": 45,
+      "columns": 27,
+      "column_names": [
+        "commune",
+        "province",
+        "code_hcp",
+        "population_legale_2024",
+        "population_municipale_2024",
+        "population_urbaine_legale_2024",
+        "population_rurale_legale_2024",
+        "hommes_pct",
+        "femmes_pct",
+        "age_0_4_ans_pct",
+        "age_5_9_ans_pct",
+        "age_10_14_ans_pct",
+        "age_15_19_ans_pct",
+        "age_20_24_ans_pct",
+        "age_25_29_ans_pct",
+        "age_30_34_ans_pct",
+        "age_35_39_ans_pct",
+        "age_40_44_ans_pct",
+        "age_45_49_ans_pct",
+        "age_50_54_ans_pct",
+        "age_55_59_ans_pct",
+        "age_60_64_ans_pct",
+        "age_65_69_ans_pct",
+        "age_70_74_ans_pct",
+        "age_75_ans_ou_plus_pct",
+        "statut_donnees",
+        "source_feuille"
+      ],
+      "dtypes": {
+        "commune": "str",
+        "province": "str",
+        "code_hcp": "str",
+        "population_legale_2024": "int64",
+        "population_municipale_2024": "int64",
+        "population_urbaine_legale_2024": "float64",
+        "population_rurale_legale_2024": "float64",
+        "hommes_pct": "float64",
+        "femmes_pct": "float64",
+        "age_0_4_ans_pct": "float64",
+        "age_5_9_ans_pct": "float64",
+        "age_10_14_ans_pct": "float64",
+        "age_15_19_ans_pct": "float64",
+        "age_20_24_ans_pct": "float64",
+        "age_25_29_ans_pct": "float64",
+        "age_30_34_ans_pct": "float64",
+        "age_35_39_ans_pct": "float64",
+        "age_40_44_ans_pct": "float64",
+        "age_45_49_ans_pct": "float64",
+        "age_50_54_ans_pct": "float64",
+        "age_55_59_ans_pct": "float64",
+        "age_60_64_ans_pct": "float64",
+        "age_65_69_ans_pct": "float64",
+        "age_70_74_ans_pct": "float64",
+        "age_75_ans_ou_plus_pct": "float64",
+        "statut_donnees": "str",
+        "source_feuille": "str"
+      },
+      "missing_by_column": {
+        "population_urbaine_legale_2024": 35,
+        "population_rurale_legale_2024": 2
+      },
+      "missing_cells": 37,
+      "duplicate_full_rows": 0,
+      "duplicate_keys": {},
+      "negative_numeric_counts": {}
+    }
+  ],
+  "cross_table_validation": "OK",
+  "hcp_rgph2024_checks": {
+    "rows_45": true,
+    "unique_hcp_code": true,
+    "legal_total_687290": true,
+    "residence_total_687290": true,
+    "residence_matches_legal_by_commune": true
+  },
+  "interpretation": "Missing values and zero/negative values are reported, never automatically imputed."
+}

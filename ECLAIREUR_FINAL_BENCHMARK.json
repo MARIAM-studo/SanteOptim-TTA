@@ -1,0 +1,172 @@
+{
+  "method": "paired V4 synthetic benchmark; independent seed blocks; same scenario outcomes and budget per arm",
+  "selected_method": "M_hybrid",
+  "replicates_per_split": 100,
+  "split_seed_ranges": {
+    "development": [
+      12000,
+      12099
+    ],
+    "validation": [
+      22000,
+      22099
+    ],
+    "test": [
+      32000,
+      32099
+    ]
+  },
+  "budget_global_mmad": 30.0,
+  "horizon_years": 5,
+  "mobile_units": 1,
+  "acquisition_methods": [
+    "uncertainty",
+    "entropy",
+    "expected_model_change",
+    "thompson",
+    "upper_confidence_bound",
+    "evsi",
+    "decision_aware",
+    "hybrid"
+  ],
+  "validation_mean_decision_benefit": {
+    "A_fixed_only": 0.007026115441356328,
+    "B_fixed_mobile_no_learning": 0.013161068640192486,
+    "C_random_learning": 0.009553270126480188,
+    "D_legacy_eclaireur": 0.009554959632855761,
+    "M_decision_aware": 0.011589922264886345,
+    "M_entropy": 0.010304365706632498,
+    "M_evsi": 0.011401840623473394,
+    "M_expected_model_change": 0.008040676019623046,
+    "M_hybrid": 0.012571182747788935,
+    "M_legacy_eclaireur": 0.009554959632855761,
+    "M_thompson": 0.009591593448780135,
+    "M_uncertainty": 0.010304365706632498,
+    "M_upper_confidence_bound": 0.01040502566059399
+  },
+  "test_paired_decision_benefit_differences": {
+    "selected_vs_random": {
+      "mean": 0.0031429577630415627,
+      "ci95_low": 0.0029586992296822628,
+      "ci95_high": 0.0033272162964008626,
+      "n": 100
+    },
+    "selected_vs_no_learning": {
+      "mean": -0.0006828963043671881,
+      "ci95_low": -0.0008180745250111307,
+      "ci95_high": -0.0005477180837232456,
+      "n": 100
+    },
+    "selected_vs_legacy": {
+      "mean": 0.0029121740576554516,
+      "ci95_low": 0.0027276654904053762,
+      "ci95_high": 0.003096682624905527,
+      "n": 100
+    }
+  },
+  "test_metrics": [
+    {
+      "arm": "A_fixed_only",
+      "seed": 32049.5,
+      "brier": 0.23358772484542673,
+      "mae_latent": 0.08158423323511756,
+      "rmse_latent": 0.10157868382415006,
+      "calibration_error_ece": 0.062235348624167214,
+      "coverage": 0.01385004874216124,
+      "decision_benefit": 0.006976172320767242,
+      "equity_q10": 0.0,
+      "local_beta_variance_reduction_no_transfer": 0.0,
+      "predictive_dispersion_change_not_epistemic": 0.0,
+      "total_cost_mmad": 25.2,
+      "sampled_count": 0.0
+    },
+    {
+      "arm": "B_fixed_mobile_no_learning",
+      "seed": 32049.5,
+      "brier": 0.23358772484542673,
+      "mae_latent": 0.08158423323511756,
+      "rmse_latent": 0.10157868382415006,
+      "calibration_error_ece": 0.062235348624167214,
+      "coverage": 0.024752287971598598,
+      "decision_benefit": 0.013193631600091849,
+      "equity_q10": 0.0,
+      "local_beta_variance_reduction_no_transfer": 0.0,
+      "predictive_dispersion_change_not_epistemic": 0.0,
+      "total_cost_mmad": 17.5,
+      "sampled_count": 0.0
+    },
+    {
+      "arm": "C_random_learning",
+      "seed": 32049.5,
+      "brier": 0.2487564275035786,
+      "mae_latent": 0.1310090773571679,
+      "rmse_latent": 0.15720107131083508,
+      "calibration_error_ece": 0.11512444043767314,
+      "coverage": 0.019331082948973503,
+      "decision_benefit": 0.009367777532683096,
+      "equity_q10": 0.0,
+      "local_beta_variance_reduction_no_transfer": 0.0001659318967733192,
+      "predictive_dispersion_change_not_epistemic": -0.003701369129540967,
+      "total_cost_mmad": 17.5,
+      "sampled_count": 6.0
+    },
+    {
+      "arm": "D_legacy_eclaireur",
+      "seed": 32049.5,
+      "brier": 0.26577619455085627,
+      "mae_latent": 0.1629543867477558,
+      "rmse_latent": 0.18867568023667095,
+      "calibration_error_ece": 0.13165466551199048,
+      "coverage": 0.017943808290532378,
+      "decision_benefit": 0.009598561238069207,
+      "equity_q10": 0.0,
+      "local_beta_variance_reduction_no_transfer": 0.00012365797391041642,
+      "predictive_dispersion_change_not_epistemic": 0.0015165044080747974,
+      "total_cost_mmad": 17.5,
+      "sampled_count": 6.0
+    },
+    {
+      "arm": "M_hybrid",
+      "seed": 32049.5,
+      "brier": 0.2501624074738665,
+      "mae_latent": 0.13682898773100502,
+      "rmse_latent": 0.16201264643960284,
+      "calibration_error_ece": 0.10815763127613627,
+      "coverage": 0.024874739920557554,
+      "decision_benefit": 0.01251073529572466,
+      "equity_q10": 0.0,
+      "local_beta_variance_reduction_no_transfer": 0.00036403685327720674,
+      "predictive_dispersion_change_not_epistemic": -0.001240996030885991,
+      "total_cost_mmad": 17.5,
+      "sampled_count": 6.0
+    }
+  ],
+  "test_posthoc_calibration_selected_method": {
+    "raw": {
+      "brier_binary": 0.24872227088373977,
+      "calibration_error_ece": 0.06444365954089167
+    },
+    "platt_validation_fit": {
+      "brier_binary": 0.24282445627330754,
+      "calibration_error_ece": 0.01583172508361724
+    },
+    "isotonic_validation_fit": {
+      "brier_binary": 0.24248083680338015,
+      "calibration_error_ece": 0.031040342213471583
+    }
+  },
+  "selection_bias_diagnostics": {
+    "random_sampling": "known uniform propensity within the eligible pool; inverse propensity is constant and cannot alter the fitted likelihood",
+    "deterministic_active_policies": "zero inclusion probability for many eligible points; positivity fails, so IPW/AIPW effects are not identifiable from this design and no fabricated correction is applied"
+  },
+  "test_site_change_frequency_vs_B": 0.0,
+  "data_status": "covariates partly proxy-based; outcomes and latent risk synthetic; no clinical effectiveness inference",
+  "limits": [
+    "EVSI and decision-aware scores are transparent one-step proxies for expected decision leverage, not exact posterior integration over all future portfolios.",
+    "All acquisition arms use the same small sample size of six; six labels frequently produce weak or unstable classifiers.",
+    "Platt and isotonic calibrators are fit on validation held-out predictions and evaluated once on final test; these results are synthetic.",
+    "The reported local Beta variance only updates sampled units and assumes independent Bernoulli labels; it does not measure transferred model uncertainty.",
+    "MAE/RMSE compare predictions to synthetic latent probabilities; Brier compares predictions to held-out binary outcomes.",
+    "The old V3 benchmark remains unchanged and is the legacy comparator."
+  ]
+}

@@ -1,0 +1,15 @@
+.sante-map { min-width: 0; }
+.sante-map .leaflet-container { z-index: 0; border-radius: 10px; background: #e9eef0; }
+.sante-map-legend { display: flex; flex-wrap: wrap; gap: 10px 20px; margin: 6px 0 12px; font-size: .82rem; color: #334155; }
+.sante-map-legend span { display: inline-flex; align-items: center; gap: 7px; }
+.map-dot { display: inline-block; width: 11px; height: 11px; border: 2px solid white; border-radius: 50%; box-shadow: 0 0 0 1px #94a3b8; }
+.map-dot.commune { background: #1875ad; }
+.map-dot.facility { background: #15917e; }
+.map-dot.candidate { background: #df8518; outline: 2px dashed #df8518; outline-offset: 1px; }
+.sante-map-caveat, .sante-map-offline-note { margin: 8px 0 0; font-size: .78rem; color: #586779; line-height: 1.45; }
+.sante-map-empty { padding: 20px; border: 1px dashed #98a5b6; border-radius: 10px; color: #586779; }
+.sante-map-offline { display: block; width: 100%; height: auto; min-height: 280px; background: #f2f6f5; border-radius: 10px; }
+.sante-map-offline rect { fill: #e5eeed; stroke: #b5c5c8; }
+.sante-map-offline circle { vector-effect: non-scaling-stroke; }
+.offline-title { font-size: 11px; fill: #24394a; font-weight: 700; }
+.offline-note { font-size: 9px; fill: #56687a; }

@@ -1,0 +1,4 @@
+scenario,budget_mmad,K,sites_moteur,sites_enumeration,communes_mises_a_niveau,cout_mmad,budget_respecte,K_respecte,couverture_demande_moteur,couverture_demande_independante,couverture_population,population_couverte,population_non_couverte,communes_couvertes,tres_vulnerables_couvertes,gain_population_vs_actuel,mmad_par_1000_hab_gagnes,imbrique_dans_scenario_suivant
+S1,20.0,2,C07 C09,C07 C09,"Iounane, Mansoura",20.0,True,True,0.831,0.831,0.8376,575661,111629,34,11/16,33020,0.606,True
+S2,40.0,4,C05 C07 C09 C14,C05 C07 C09 C14,"Bni Smih, Iounane, Mansoura, Bni Quolla",38.0,True,True,0.8725,0.8725,0.8775,603130,84160,36,11/16,60489,0.628,True
+S3,70.0,7,C05 C06 C07 C09 C10 C12 C14,C05 C06 C07 C09 C10 C12 C14,"Bni Smih, Derdara, Iounane, Mansoura, Oued Malha, Asjen, Bni Quolla",66.0,True,True,0.9269,0.9269,0.9282,637960,49330,39,13/16,95319,0.692,

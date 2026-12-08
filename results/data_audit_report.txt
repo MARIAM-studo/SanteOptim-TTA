@@ -1,0 +1,78 @@
+
+== data/external/chefchaouen_communes_rgph2024.csv [observed_secondary_source]
+rows=28 columns=3
+columns=['commune', 'type_commune', 'population_2024']
+missing={}
+duplicate_rows=0 duplicate_keys={}
+negative_numeric={}
+
+== data/external/ouezzane_communes_rgph2024.csv [observed_secondary_source]
+rows=17 columns=4
+columns=['commune', 'type_commune', 'population_2014', 'population_2024']
+missing={}
+duplicate_rows=0 duplicate_keys={}
+negative_numeric={}
+
+== data/external/communes_coordonnees_wikidata.csv [observed_source_wikidata]
+rows=45 columns=6
+columns=['commune', 'province', 'wikidata_id', 'lon', 'lat', 'remarque']
+missing={'remarque': 42}
+duplicate_rows=0 duplicate_keys={}
+negative_numeric={'lon': 45}
+
+== data/external/hcp_pauvrete_multidim_2024_communes.csv [observed_official_hcp_source]
+rows=47 columns=18
+columns=['libelle', 'code', 'niveau', 'annee', 'ipm', 'taux_pauvrete_pct', 'intensite_pct', 'taux_vulnerabilite_pct', 'priv_mortalite_infantile', 'priv_handicap', 'priv_scolarisation_enfants', 'priv_annees_scolarite', 'priv_electricite', 'priv_eau', 'priv_assainissement', 'priv_logement', 'priv_mode_cuisson', 'priv_actifs']
+missing={}
+duplicate_rows=0 duplicate_keys={}
+negative_numeric={}
+
+== data/external/etablissements_sante_essp2025_hopitaux2024.csv [observed_msps_source]
+rows=97 columns=5
+columns=['province', 'commune', 'nom', 'categorie', 'source']
+missing={}
+duplicate_rows=0 duplicate_keys={'commune': 52}
+negative_numeric={}
+
+== data/processed/zones.csv [observed_plus_calculated_plus_hypothetical]
+rows=45 columns=20
+columns=['zone_id', 'zone_name', 'province', 'zone_type', 'population', 'lon', 'lat', 'x_km', 'y_km', 'wikidata_id', 'ipm', 'taux_pauvrete_pct', 'taux_vulnerabilite_pct', 'priv_eau', 'priv_annees_scolarite', 'ivs_demo', 'demande_simulee', 'vitesse_moy_kmh', 'facteur_detour', 'data_status']
+missing={}
+duplicate_rows=0 duplicate_keys={}
+negative_numeric={'lon': 45, 'x_km': 7}
+
+== data/processed/sites.csv [observed_facilities_plus_hypothetical_upgrades]
+rows=45 columns=13
+columns=['site_id', 'site_name', 'statut', 'type_site', 'capacite_annuelle', 'cout_installation_mmad', 'data_status', 'x_km', 'y_km', 'lon', 'lat', 'commune', 'province']
+missing={}
+duplicate_rows=0 duplicate_keys={}
+negative_numeric={'x_km': 7, 'lon': 45}
+
+== data/processed/distances.csv [calculated_from_coordinates_and_assumed_speeds]
+rows=2025 columns=5
+columns=['zone_id', 'site_id', 'distance_km', 'temps_min', 'data_status']
+missing={}
+duplicate_rows=0 duplicate_keys={'zone_id': 1980, 'site_id': 1980}
+negative_numeric={}
+
+== data/processed/scenarios.csv [hypothetical_scenarios]
+rows=3 columns=7
+columns=['scenario_id', 'nom', 'budget_mmad', 'max_sites', 'seuil_minutes', 'inclure_existants', 'description']
+missing={}
+duplicate_rows=0 duplicate_keys={}
+negative_numeric={}
+
+== data/processed/rgph2024_commune_demographics.csv [official_hcp_rgph2024_derived_commune_table]
+rows=45 columns=27
+columns=['commune', 'province', 'code_hcp', 'population_legale_2024', 'population_municipale_2024', 'population_urbaine_legale_2024', 'population_rurale_legale_2024', 'hommes_pct', 'femmes_pct', 'age_0_4_ans_pct', 'age_5_9_ans_pct', 'age_10_14_ans_pct', 'age_15_19_ans_pct', 'age_20_24_ans_pct', 'age_25_29_ans_pct', 'age_30_34_ans_pct', 'age_35_39_ans_pct', 'age_40_44_ans_pct', 'age_45_49_ans_pct', 'age_50_54_ans_pct', 'age_55_59_ans_pct', 'age_60_64_ans_pct', 'age_65_69_ans_pct', 'age_70_74_ans_pct', 'age_75_ans_ou_plus_pct', 'statut_donnees', 'source_feuille']
+missing={'population_urbaine_legale_2024': 35, 'population_rurale_legale_2024': 2}
+duplicate_rows=0 duplicate_keys={}
+negative_numeric={}
+
+RGPH Chefchaouen: 412713; reference=412713; match=True
+
+RGPH Ouezzane: 274577; reference=274577; match=True
+
+Official HCP RGPH 2024 commune checks: {'rows_45': True, 'unique_hcp_code': True, 'legal_total_687290': True, 'residence_total_687290': True, 'residence_matches_legal_by_commune': True}; population_municipale=684090; urban_nulls=35; rural_nulls=2
+
+Cross-table validation: OK

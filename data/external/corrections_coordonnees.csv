@@ -1,0 +1,2 @@
+commune,ancien_wikidata_id,ancien_lon,ancien_lat,nouveau_wikidata_id,nouveau_lon,nouveau_lat,motif,date
+Mansoura,Q28884284,-5.3556593,35.1310631,Q6751865,-4.9655415,34.8359972,"Q28884284 est un douar de la commune de Derdara (P131 = Q5261728), pas la commune. La commune rurale est Q6751865 « Mançoura » (P131 = province de Chefchaouen, population P1082 = 13 526, identique au RGPH 2024). Détecté par l'audit : 36,7 km des autres communes de son cercle HCP (115106), contre 19 km au plus pour toutes les autres communes",2026-12-07

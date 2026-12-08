@@ -1,0 +1,50 @@
+{
+  "nb_zones": 45,
+  "nb_sites_existants": 28,
+  "nb_sites_candidats": 17,
+  "population_totale": 687290,
+  "demande_totale": 817201,
+  "ivs_moyen": 0.548,
+  "seuil_minutes": 20,
+  "couverture_actuelle": {
+    "demande_totale": 817201.0,
+    "demande_couverte": 637699.0,
+    "demande_non_couverte": 179502.0,
+    "taux_couverture_demande": 0.7803,
+    "population_totale": 687290.0,
+    "population_couverte": 542641.0,
+    "population_non_couverte": 144649.0,
+    "taux_couverture_population": 0.7895,
+    "zones_couvertes": 32,
+    "zones_non_couvertes": 13,
+    "zones_forte_vulnerabilite": 16,
+    "zones_forte_vulnerabilite_couvertes": 10,
+    "taux_couverture_forte_vulnerabilite": 0.6754
+  },
+  "temps_moyen_structure_existante_min": 15.0,
+  "temps_moyen_pondere_population_min": 12.8,
+  "par_type_zone": [
+    {
+      "zone_type": "rural",
+      "population": 216840,
+      "demande": 265019,
+      "ivs_moyen": 0.565,
+      "nb_zones": 16
+    },
+    {
+      "zone_type": "rural_montagne",
+      "population": 366545,
+      "demande": 451652,
+      "ivs_moyen": 0.578,
+      "nb_zones": 27
+    },
+    {
+      "zone_type": "urbain",
+      "population": 103905,
+      "demande": 100530,
+      "ivs_moyen": 0.014,
+      "nb_zones": 2
+    }
+  ],
+  "data_status": "reel_et_hypotheses"
+}

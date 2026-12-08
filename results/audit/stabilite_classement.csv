@@ -1,0 +1,46 @@
+zone_id,zone_name,rang_reference,rang_median_mc,rang_p05,rang_p95,freq_top10
+CH21,Ouaouzgane,1,1.0,1.0,6.0,1.0
+CH09,Bni Mansour,2,2.0,1.0,9.0,0.98
+CH15,Derdara,3,4.0,2.0,9.0,0.96
+OZ16,Zghira,4,5.0,3.0,17.0,0.81
+CH20,Mansoura,5,6.0,4.0,9.0,1.0
+OZ04,Brikcha,6,7.0,2.0,28.0,0.6
+CH12,Bni Selmane,7,8.0,5.0,16.0,0.77
+OZ15,Teroual,8,8.0,5.0,19.0,0.72
+CH22,Oued Malha,9,11.0,3.0,23.0,0.47
+CH24,Talambote,10,12.0,2.0,36.0,0.47
+CH08,Bni Faghloum,11,12.0,8.0,17.0,0.3
+OZ09,Mzefroune,12,12.0,5.0,27.0,0.44
+CH06,Bni Bouzra,13,13.0,8.0,23.0,0.24
+CH27,Tassift,14,13.0,8.0,23.0,0.19
+CH16,Fifi,15,15.0,5.0,37.0,0.33
+CH05,Bni Ahmed Gharbia,16,18.0,12.0,25.0,0.0
+OZ10,Ouannana,17,17.0,8.0,31.0,0.17
+OZ03,Bni Quolla,18,17.0,5.0,37.0,0.27
+OZ02,Aïn Beida,19,21.0,13.0,27.0,0.0
+OZ13,Sidi Bousber,20,19.0,10.0,37.0,0.07
+OZ12,Sidi Ahmed Cherif,21,20.0,14.0,34.0,0.0
+OZ05,Kalaat Bouqorra,22,21.0,12.0,31.0,0.02
+CH23,Steha,23,23.0,15.0,30.0,0.0
+CH18,Laghdir,24,24.0,10.0,39.0,0.05
+CH13,Bni Smih,25,24.0,15.0,31.0,0.0
+OZ01,Asjen,26,24.0,8.0,40.0,0.12
+CH17,Iounane,27,27.0,11.0,35.0,0.02
+CH04,Bni Ahmed Cherqia,28,26.0,20.0,32.0,0.0
+CH19,M'Tioua,29,26.0,17.0,39.0,0.0
+CH26,Tanaqoub,30,29.0,20.0,35.0,0.0
+OZ17,Zoumi,31,30.0,25.0,36.0,0.0
+CH25,Tamorot,32,32.0,18.0,36.05,0.0
+CH07,Bni Darkoul,33,31.0,22.0,35.0,0.0
+CH03,Bab Taza,34,31.0,22.0,36.0,0.0
+OZ07,Masmouda,35,33.5,18.0,40.0,0.0
+CH28,Tizgane,36,34.0,26.0,36.0,0.0
+OZ08,Moqrissat,37,38.0,25.0,42.0,0.0
+CH01,Amtar,38,37.0,28.0,42.0,0.0
+CH10,Bni Rzine,39,39.0,29.0,41.0,0.0
+OZ06,Lamjaara,40,39.0,34.0,41.0,0.0
+OZ14,Sidi Redouane,41,41.0,35.0,42.0,0.0
+CH11,Bni Salah,42,42.0,39.0,43.0,0.0
+CH02,Bab Berred,43,43.0,38.0,43.0,0.0
+OZ11,Ouezzane,44,44.0,44.0,45.0,0.0
+CH14,Chefchaouen,45,45.0,44.0,45.0,0.0

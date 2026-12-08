@@ -1,0 +1,51 @@
+{
+  "formule": "ICV_i = (1/4) * somme_k (x_ik - min_k) / (max_k - min_k), k = IPM, taux de vulnérabilité, privation eau, privation années de scolarité (HCP 2024)",
+  "cronbach_alpha": 0.78,
+  "acp_part_variance_axe1": 0.608,
+  "acp_charges_axe1": {
+    "ipm": 0.501,
+    "taux_vulnerabilite_pct": 0.525,
+    "priv_eau": 0.397,
+    "priv_annees_scolarite": 0.562
+  },
+  "poids_acp_normalises": {
+    "ipm": 0.251,
+    "taux_vulnerabilite_pct": 0.276,
+    "priv_eau": 0.158,
+    "priv_annees_scolarite": 0.315
+  },
+  "methodes_alternatives": {
+    "zscore": {
+      "spearman_vs_reference": 0.997,
+      "communes_communes_top10": 9
+    },
+    "rang": {
+      "spearman_vs_reference": 0.985,
+      "communes_communes_top10": 7
+    },
+    "geometrique": {
+      "spearman_vs_reference": 0.973,
+      "communes_communes_top10": 9
+    },
+    "poids_ACP": {
+      "spearman_vs_reference": 0.977,
+      "communes_communes_top10": 8
+    },
+    "IPM_seul": {
+      "spearman_vs_reference": 0.71,
+      "communes_communes_top10": 5
+    }
+  },
+  "monte_carlo_poids": {
+    "tirages": 2000,
+    "loi": "Dirichlet(1,1,1,1)",
+    "spearman_median": 0.904,
+    "spearman_p05": 0.775,
+    "spearman_min": 0.618
+  },
+  "ecart_max_indice_fichier_vs_formule": 0.0,
+  "sens_monotone_croissant": true,
+  "seuil_forte_vulnerabilite": 0.6,
+  "communes_au_dessus_du_seuil": 16,
+  "communes_dans_le_tercile_superieur": 15
+}

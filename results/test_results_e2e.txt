@@ -1,0 +1,24 @@
+OK   Tableau de bord : 45 communes affichées
+OK   Tableau de bord : population réelle 687 290
+OK   Diagnostic : 45 lignes dans le tableau
+OK   Diagnostic : filtre montagne -> 27 communes rurales de Chefchaouen
+OK   Diagnostic : analyse statistique affichée (Cronbach, Spearman)
+OK   Diagnostic : indice présenté comme composite, pas IVS-TTA officiel
+OK   Simulation S2 automatique : couverture 87,3 %
+OK   Simulation S3 : couverture 92,7 %
+OK   Seuil 35 min : couverture modifiée (100,0 %)
+OK   Extension capacitaire : KPI 'demande réellement servie' affiché
+OK   Historique : 4 simulations
+OK   Cas limite K=0 sans existants : couverture 0 %
+OK   Comparaison : trois taux 83,1 / 87,3 / 92,7
+OK   Comparaison : zones jamais couvertes listées
+OK   Comparaison : incertitude Monte Carlo affichée
+OK   Comparaison : communes couvertes sur 45
+OK   Comparaison capacitaire recalculée (77,5 %)
+OK   Comparaison capacitaire : demande réellement servie affichée (91,5 %)
+OK   Mobile : menu burger visible
+OK   Mobile : pas de débordement horizontal (largeur 390)
+OK   API injoignable : message d'erreur affiché
+OK   Aucune erreur JavaScript dans la console (0)
+
+22/22 vérifications réussies

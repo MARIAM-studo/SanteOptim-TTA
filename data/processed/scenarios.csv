@@ -1,0 +1,4 @@
+scenario_id,nom,budget_mmad,max_sites,seuil_minutes,inclure_existants,description
+S1,Ressources limitées,20,2,20,True,Budget serré : 2 mises à niveau maximum
+S2,Ressources intermédiaires,40,4,20,True,Budget moyen : 4 mises à niveau maximum
+S3,Ressources renforcées,70,7,20,True,Budget élevé : 7 mises à niveau maximum

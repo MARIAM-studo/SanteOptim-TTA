@@ -1,0 +1,46 @@
+{
+  "communes_modele": 45,
+  "communes_chefchaouen": 28,
+  "communes_ouezzane": 17,
+  "population_modele": 687290,
+  "population_chefchaouen_somme": 412713,
+  "population_chefchaouen_publiee": 412713,
+  "population_ouezzane_somme": 274577,
+  "population_ouezzane_publiee": 274577,
+  "communes_hcp_appariees": 45,
+  "ipm_egal_H_x_A_ecart_max": 0.00048,
+  "indicateurs_pct_dans_0_100": true,
+  "etablissements_total": 97,
+  "essp_2025": 95,
+  "hopitaux_2024": 2,
+  "etablissements_par_categorie": {
+    "DR": 39,
+    "CSR-2": 26,
+    "CSR-1": 18,
+    "CSU-1": 9,
+    "HP": 2,
+    "CRSR": 1,
+    "CDTMR": 1,
+    "CSU-2": 1
+  },
+  "etablissements_par_province": {
+    "Chefchaouen": 56,
+    "Ouezzane": 41
+  },
+  "communes_avec_niveau2": 28,
+  "communes_candidates_mise_a_niveau": 17,
+  "population_identique_wikidata": 45,
+  "entites_wikidata_de_type_commune": 45,
+  "distance_max_au_voisin_du_meme_cercle_km": [
+    "Ouaouzgane",
+    19.1
+  ],
+  "coordonnees_dupliquees": 0,
+  "corrections_appliquees": [
+    {
+      "commune": "Mansoura",
+      "ancien_wikidata_id": "Q28884284",
+      "nouveau_wikidata_id": "Q6751865"
+    }
+  ]
+}

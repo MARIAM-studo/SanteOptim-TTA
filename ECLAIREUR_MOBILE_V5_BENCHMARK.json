@@ -1,0 +1,506 @@
+{
+  "method": "paired longitudinal simulation; common latent demand trajectory per seed; route service and observations only at visited settlements (source douars or explicitly synthetic residual proxies)",
+  "selected_adaptive_on_validation": "eclaireur_benefit_equity",
+  "primary_selection_metric": "mean cumulative consultations, adaptive policies only; all secondary equity and regret measures reported",
+  "replicates_per_split": 100,
+  "split_seed_ranges": {
+    "development": [
+      41000,
+      41099
+    ],
+    "validation": [
+      51000,
+      51099
+    ],
+    "test": [
+      61000,
+      61099
+    ]
+  },
+  "strategy_names": [
+    "fixed_nonadaptive",
+    "optimized_no_learning",
+    "adaptive_random",
+    "thompson_sampling",
+    "ucb",
+    "eclaireur_benefit_equity"
+  ],
+  "validation_mean_consultations": {
+    "adaptive_random": 156.2,
+    "eclaireur_benefit_equity": 238.21,
+    "fixed_nonadaptive": 238.57,
+    "optimized_no_learning": 238.57,
+    "thompson_sampling": 213.34,
+    "ucb": 232.44
+  },
+  "test_mean_metrics": [
+    {
+      "strategy": "adaptive_random",
+      "consultations_cumulative": 160.94,
+      "unmet_demand_cumulative_simulated": 5633.18,
+      "vulnerable_coverage_rate": 0.017317864666082712,
+      "cost_per_consultation_mmad": 0.021482585608357696,
+      "distance_km_network_estimated": 7742.093437859585,
+      "travel_time_hours_network_estimated": 1153.6648729244191,
+      "cumulative_regret_vs_zero_travel_capacity_upper_bound": 2773.04,
+      "equity_q10_commune_need_coverage": 0.0,
+      "equity_gap_commune_need_coverage": 0.6800373060086361,
+      "uncertainty_variance_reduction_gamma_proxy": 0.013439752210112876
+    },
+    {
+      "strategy": "eclaireur_benefit_equity",
+      "consultations_cumulative": 238.32,
+      "unmet_demand_cumulative_simulated": 5555.8,
+      "vulnerable_coverage_rate": 0.06925586134063882,
+      "cost_per_consultation_mmad": 0.01426546462911535,
+      "distance_km_network_estimated": 7886.557352055175,
+      "travel_time_hours_network_estimated": 1105.9882947080912,
+      "cumulative_regret_vs_zero_travel_capacity_upper_bound": 2695.66,
+      "equity_q10_commune_need_coverage": 0.0,
+      "equity_gap_commune_need_coverage": 0.7812177678193645,
+      "uncertainty_variance_reduction_gamma_proxy": 0.008141031068866121
+    },
+    {
+      "strategy": "fixed_nonadaptive",
+      "consultations_cumulative": 241.82,
+      "unmet_demand_cumulative_simulated": 5552.3,
+      "vulnerable_coverage_rate": 0.07381953059450189,
+      "cost_per_consultation_mmad": 0.013932217649249996,
+      "distance_km_network_estimated": 7883.002352764798,
+      "travel_time_hours_network_estimated": 1100.35686172979,
+      "cumulative_regret_vs_zero_travel_capacity_upper_bound": 2692.16,
+      "equity_q10_commune_need_coverage": 0.0,
+      "equity_gap_commune_need_coverage": 0.7800590207509736,
+      "uncertainty_variance_reduction_gamma_proxy": 0.007208542712932094
+    },
+    {
+      "strategy": "optimized_no_learning",
+      "consultations_cumulative": 241.82,
+      "unmet_demand_cumulative_simulated": 5552.3,
+      "vulnerable_coverage_rate": 0.07381953059450189,
+      "cost_per_consultation_mmad": 0.013932217649249996,
+      "distance_km_network_estimated": 7883.002352764798,
+      "travel_time_hours_network_estimated": 1100.35686172979,
+      "cumulative_regret_vs_zero_travel_capacity_upper_bound": 2692.16,
+      "equity_q10_commune_need_coverage": 0.0,
+      "equity_gap_commune_need_coverage": 0.7800590207509736,
+      "uncertainty_variance_reduction_gamma_proxy": 0.007208542712932094
+    },
+    {
+      "strategy": "thompson_sampling",
+      "consultations_cumulative": 220.26,
+      "unmet_demand_cumulative_simulated": 5573.86,
+      "vulnerable_coverage_rate": 0.06040793353217881,
+      "cost_per_consultation_mmad": 0.01564742363204949,
+      "distance_km_network_estimated": 8002.752075531753,
+      "travel_time_hours_network_estimated": 1113.3357774450312,
+      "cumulative_regret_vs_zero_travel_capacity_upper_bound": 2713.72,
+      "equity_q10_commune_need_coverage": 0.0,
+      "equity_gap_commune_need_coverage": 0.6873428168168131,
+      "uncertainty_variance_reduction_gamma_proxy": 0.01242535435831766
+    },
+    {
+      "strategy": "ucb",
+      "consultations_cumulative": 236.0,
+      "unmet_demand_cumulative_simulated": 5558.12,
+      "vulnerable_coverage_rate": 0.06739305518420588,
+      "cost_per_consultation_mmad": 0.014433228077050544,
+      "distance_km_network_estimated": 7960.936055120471,
+      "travel_time_hours_network_estimated": 1108.2494401681104,
+      "cumulative_regret_vs_zero_travel_capacity_upper_bound": 2697.98,
+      "equity_q10_commune_need_coverage": 0.0,
+      "equity_gap_commune_need_coverage": 0.7479198603034906,
+      "uncertainty_variance_reduction_gamma_proxy": 0.010173582897576226
+    }
+  ],
+  "test_paired_consultation_differences": {
+    "eclaireur_benefit_equity_vs_fixed_nonadaptive": {
+      "mean": -3.5,
+      "ci95_low": -6.436102055566407,
+      "ci95_high": -0.5638979444335934,
+      "n": 100
+    },
+    "eclaireur_benefit_equity_vs_optimized_no_learning": {
+      "mean": -3.5,
+      "ci95_low": -6.436102055566407,
+      "ci95_high": -0.5638979444335934,
+      "n": 100
+    },
+    "eclaireur_benefit_equity_vs_adaptive_random": {
+      "mean": 77.38,
+      "ci95_low": 69.1432105251481,
+      "ci95_high": 85.61678947485188,
+      "n": 100
+    },
+    "eclaireur_benefit_equity_vs_thompson_sampling": {
+      "mean": 18.06,
+      "ci95_low": 12.31674806625688,
+      "ci95_high": 23.80325193374312,
+      "n": 100
+    },
+    "eclaireur_benefit_equity_vs_ucb": {
+      "mean": 2.32,
+      "ci95_low": -0.29415092517411123,
+      "ci95_high": 4.9341509251741105,
+      "n": 100
+    }
+  },
+  "test_paired_metric_differences_vs_optimized_no_learning": {
+    "consultations_cumulative": {
+      "fixed_nonadaptive_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "adaptive_random_vs_optimized_no_learning": {
+        "mean": -80.88,
+        "ci95_low": -88.8416958211966,
+        "ci95_high": -72.9183041788034,
+        "n": 100
+      },
+      "thompson_sampling_vs_optimized_no_learning": {
+        "mean": -21.56,
+        "ci95_low": -26.491985263162928,
+        "ci95_high": -16.62801473683707,
+        "n": 100
+      },
+      "ucb_vs_optimized_no_learning": {
+        "mean": -5.82,
+        "ci95_low": -8.457851698664538,
+        "ci95_high": -3.1821483013354626,
+        "n": 100
+      },
+      "eclaireur_benefit_equity_vs_optimized_no_learning": {
+        "mean": -3.5,
+        "ci95_low": -6.436102055566407,
+        "ci95_high": -0.5638979444335934,
+        "n": 100
+      }
+    },
+    "unmet_demand_cumulative_simulated": {
+      "fixed_nonadaptive_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "adaptive_random_vs_optimized_no_learning": {
+        "mean": 80.88,
+        "ci95_low": 72.9183041788034,
+        "ci95_high": 88.8416958211966,
+        "n": 100
+      },
+      "thompson_sampling_vs_optimized_no_learning": {
+        "mean": 21.56,
+        "ci95_low": 16.62801473683707,
+        "ci95_high": 26.491985263162928,
+        "n": 100
+      },
+      "ucb_vs_optimized_no_learning": {
+        "mean": 5.82,
+        "ci95_low": 3.1821483013354626,
+        "ci95_high": 8.457851698664538,
+        "n": 100
+      },
+      "eclaireur_benefit_equity_vs_optimized_no_learning": {
+        "mean": 3.5,
+        "ci95_low": 0.5638979444335934,
+        "ci95_high": 6.436102055566407,
+        "n": 100
+      }
+    },
+    "vulnerable_coverage_rate": {
+      "fixed_nonadaptive_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "adaptive_random_vs_optimized_no_learning": {
+        "mean": -0.056501665928419174,
+        "ci95_low": -0.060274205527557856,
+        "ci95_high": -0.05272912632928049,
+        "n": 100
+      },
+      "thompson_sampling_vs_optimized_no_learning": {
+        "mean": -0.013411597062323071,
+        "ci95_low": -0.01640154687389632,
+        "ci95_high": -0.010421647250749821,
+        "n": 100
+      },
+      "ucb_vs_optimized_no_learning": {
+        "mean": -0.006426475410296011,
+        "ci95_low": -0.008587515401284107,
+        "ci95_high": -0.004265435419307915,
+        "n": 100
+      },
+      "eclaireur_benefit_equity_vs_optimized_no_learning": {
+        "mean": -0.004563669253863067,
+        "ci95_low": -0.007220684928998801,
+        "ci95_high": -0.0019066535787273329,
+        "n": 100
+      }
+    },
+    "cost_per_consultation_mmad": {
+      "fixed_nonadaptive_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "adaptive_random_vs_optimized_no_learning": {
+        "mean": 0.007550367959107702,
+        "ci95_low": 0.006350175598362965,
+        "ci95_high": 0.008750560319852439,
+        "n": 100
+      },
+      "thompson_sampling_vs_optimized_no_learning": {
+        "mean": 0.001715205982799495,
+        "ci95_low": 0.001252213819168355,
+        "ci95_high": 0.002178198146430635,
+        "n": 100
+      },
+      "ucb_vs_optimized_no_learning": {
+        "mean": 0.0005010104278005479,
+        "ci95_low": 0.00022762393849682825,
+        "ci95_high": 0.0007743969171042675,
+        "n": 100
+      },
+      "eclaireur_benefit_equity_vs_optimized_no_learning": {
+        "mean": 0.00033324697986535334,
+        "ci95_low": -3.569486807914108e-06,
+        "ci95_high": 0.0006700634465386208,
+        "n": 100
+      }
+    },
+    "distance_km_network_estimated": {
+      "fixed_nonadaptive_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "adaptive_random_vs_optimized_no_learning": {
+        "mean": -140.90891490521386,
+        "ci95_low": -177.7494940970408,
+        "ci95_high": -104.06833571338692,
+        "n": 100
+      },
+      "thompson_sampling_vs_optimized_no_learning": {
+        "mean": 119.74972276695321,
+        "ci95_low": 82.86091898284096,
+        "ci95_high": 156.63852655106547,
+        "n": 100
+      },
+      "ucb_vs_optimized_no_learning": {
+        "mean": 77.93370235567117,
+        "ci95_low": 42.03155870641723,
+        "ci95_high": 113.83584600492512,
+        "n": 100
+      },
+      "eclaireur_benefit_equity_vs_optimized_no_learning": {
+        "mean": 3.5549992903762724,
+        "ci95_low": -31.24222348571439,
+        "ci95_high": 38.352222066466936,
+        "n": 100
+      }
+    },
+    "travel_time_hours_network_estimated": {
+      "fixed_nonadaptive_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "adaptive_random_vs_optimized_no_learning": {
+        "mean": 53.30801119462918,
+        "ci95_low": 48.69905270729839,
+        "ci95_high": 57.91696968195997,
+        "n": 100
+      },
+      "thompson_sampling_vs_optimized_no_learning": {
+        "mean": 12.978915715241232,
+        "ci95_low": 10.45168920140955,
+        "ci95_high": 15.506142229072914,
+        "n": 100
+      },
+      "ucb_vs_optimized_no_learning": {
+        "mean": 7.89257843832042,
+        "ci95_low": 5.83891066070772,
+        "ci95_high": 9.94624621593312,
+        "n": 100
+      },
+      "eclaireur_benefit_equity_vs_optimized_no_learning": {
+        "mean": 5.631432978301166,
+        "ci95_low": 2.8115719785234736,
+        "ci95_high": 8.451293978078859,
+        "n": 100
+      }
+    },
+    "cumulative_regret_vs_zero_travel_capacity_upper_bound": {
+      "fixed_nonadaptive_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "adaptive_random_vs_optimized_no_learning": {
+        "mean": 80.88,
+        "ci95_low": 72.9183041788034,
+        "ci95_high": 88.8416958211966,
+        "n": 100
+      },
+      "thompson_sampling_vs_optimized_no_learning": {
+        "mean": 21.56,
+        "ci95_low": 16.62801473683707,
+        "ci95_high": 26.491985263162928,
+        "n": 100
+      },
+      "ucb_vs_optimized_no_learning": {
+        "mean": 5.82,
+        "ci95_low": 3.1821483013354626,
+        "ci95_high": 8.457851698664538,
+        "n": 100
+      },
+      "eclaireur_benefit_equity_vs_optimized_no_learning": {
+        "mean": 3.5,
+        "ci95_low": 0.5638979444335934,
+        "ci95_high": 6.436102055566407,
+        "n": 100
+      }
+    },
+    "equity_q10_commune_need_coverage": {
+      "fixed_nonadaptive_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "adaptive_random_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "thompson_sampling_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "ucb_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "eclaireur_benefit_equity_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      }
+    },
+    "equity_gap_commune_need_coverage": {
+      "fixed_nonadaptive_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "adaptive_random_vs_optimized_no_learning": {
+        "mean": -0.10002171474233751,
+        "ci95_low": -0.1317958791725799,
+        "ci95_high": -0.0682475503120951,
+        "n": 100
+      },
+      "thompson_sampling_vs_optimized_no_learning": {
+        "mean": -0.09271620393416038,
+        "ci95_low": -0.11577398636482361,
+        "ci95_high": -0.06965842150349716,
+        "n": 100
+      },
+      "ucb_vs_optimized_no_learning": {
+        "mean": -0.032139160447483016,
+        "ci95_low": -0.04617223895213103,
+        "ci95_high": -0.018106081942835,
+        "n": 100
+      },
+      "eclaireur_benefit_equity_vs_optimized_no_learning": {
+        "mean": 0.0011587470683908868,
+        "ci95_low": -0.01056739433014676,
+        "ci95_high": 0.012884888466928533,
+        "n": 100
+      }
+    },
+    "uncertainty_variance_reduction_gamma_proxy": {
+      "fixed_nonadaptive_vs_optimized_no_learning": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "adaptive_random_vs_optimized_no_learning": {
+        "mean": 0.006231209497180783,
+        "ci95_low": 0.005856000042610011,
+        "ci95_high": 0.006606418951751555,
+        "n": 100
+      },
+      "thompson_sampling_vs_optimized_no_learning": {
+        "mean": 0.005216811645385566,
+        "ci95_low": 0.004469434142736365,
+        "ci95_high": 0.0059641891480347676,
+        "n": 100
+      },
+      "ucb_vs_optimized_no_learning": {
+        "mean": 0.002965040184644131,
+        "ci95_low": 0.002330306035088355,
+        "ci95_high": 0.0035997743341999074,
+        "n": 100
+      },
+      "eclaireur_benefit_equity_vs_optimized_no_learning": {
+        "mean": 0.0009324883559340264,
+        "ci95_low": 0.0005616425650637547,
+        "ci95_high": 0.001303334146804298,
+        "n": 100
+      }
+    }
+  },
+  "fleet_units": 2,
+  "periods": 8,
+  "operating_days_per_period": 20,
+  "daily_route_limit_min": 480.0,
+  "stop_intervention_minutes": 60.0,
+  "consultation_duration_minutes": 20.0,
+  "budget_global_mmad_assumed": 3.2,
+  "demand_data_status": "observed HCP douar geometry/population inputs sampled at up to three source settlements per commune, with flagged synthetic residual proxy where source douars are unavailable; need arrivals, temporal variation, served and unmet counts are synthetic",
+  "travel_data_status": "V3 shortest time path; OSM road geometry with estimated speeds/relief and synthetic connectors; distance/time estimated",
+  "scenario_assumptions": {
+    "baseline_period_need_rate_per_population": 0.001,
+    "seasonal_log_amplitude": 0.1,
+    "local_log_rate_ar1": 0.65,
+    "local_log_innovation_sd": 0.35,
+    "rate_multiplier_clipped_log_range": [
+      -1.2,
+      1.2
+    ],
+    "gamma_prior_shape_rate": [
+      2,
+      2
+    ],
+    "gamma_forgetting_factor": 0.65,
+    "route_stop_intervention_min": 60.0,
+    "consultation_min": 20.0,
+    "daily_route_limit_min": 480.0,
+    "why_temporal_model": "A bounded log-rate AR(1) process creates persistent but changing local arrivals so observations may inform the next wave; it is a disclosed stress-test assumption, not fitted Moroccan surveillance data."
+  },
+  "limitations": [
+    "Sampling three real source douars per commune and rescaling weights preserves commune totals but simplifies within-commune geography; two residual proxies remain synthetic and flagged.",
+    "Synthetic Poisson arrivals and temporal rates are not measured disease incidence or observed mobile-clinic demand.",
+    "Gamma posterior uses a discounted Poisson-rate approximation; serial dynamics are not fully modeled by the posterior.",
+    "Greedy routing is heuristic, not an exact multi-vehicle VRP; regret is measured against an optimistic zero-travel capacity upper bound, not the exact VRP optimum.",
+    "Flat mobile OPEX from V3 omits fuel/maintenance variation; distance is reported separately.",
+    "Budget and fleet are identical across all strategies; the cost assumptions are not validated procurement quotes."
+  ]
+}

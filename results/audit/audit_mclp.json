@@ -1,0 +1,99 @@
+{
+  "scenarios": [
+    {
+      "scenario": "S1",
+      "budget_mmad": 20.0,
+      "K": 2,
+      "sites_moteur": "C07 C09",
+      "sites_enumeration": "C07 C09",
+      "communes_mises_a_niveau": "Iounane, Mansoura",
+      "cout_mmad": 20.0,
+      "budget_respecte": true,
+      "K_respecte": true,
+      "couverture_demande_moteur": 0.831,
+      "couverture_demande_independante": 0.831,
+      "couverture_population": 0.8376,
+      "population_couverte": 575661,
+      "population_non_couverte": 111629,
+      "communes_couvertes": 34,
+      "tres_vulnerables_couvertes": "11/16",
+      "gain_population_vs_actuel": 33020,
+      "mmad_par_1000_hab_gagnes": 0.606,
+      "imbrique_dans_scenario_suivant": true
+    },
+    {
+      "scenario": "S2",
+      "budget_mmad": 40.0,
+      "K": 4,
+      "sites_moteur": "C05 C07 C09 C14",
+      "sites_enumeration": "C05 C07 C09 C14",
+      "communes_mises_a_niveau": "Bni Smih, Iounane, Mansoura, Bni Quolla",
+      "cout_mmad": 38.0,
+      "budget_respecte": true,
+      "K_respecte": true,
+      "couverture_demande_moteur": 0.8725,
+      "couverture_demande_independante": 0.8725,
+      "couverture_population": 0.8775,
+      "population_couverte": 603130,
+      "population_non_couverte": 84160,
+      "communes_couvertes": 36,
+      "tres_vulnerables_couvertes": "11/16",
+      "gain_population_vs_actuel": 60489,
+      "mmad_par_1000_hab_gagnes": 0.628,
+      "imbrique_dans_scenario_suivant": true
+    },
+    {
+      "scenario": "S3",
+      "budget_mmad": 70.0,
+      "K": 7,
+      "sites_moteur": "C05 C06 C07 C09 C10 C12 C14",
+      "sites_enumeration": "C05 C06 C07 C09 C10 C12 C14",
+      "communes_mises_a_niveau": "Bni Smih, Derdara, Iounane, Mansoura, Oued Malha, Asjen, Bni Quolla",
+      "cout_mmad": 66.0,
+      "budget_respecte": true,
+      "K_respecte": true,
+      "couverture_demande_moteur": 0.9269,
+      "couverture_demande_independante": 0.9269,
+      "couverture_population": 0.9282,
+      "population_couverte": 637960,
+      "population_non_couverte": 49330,
+      "communes_couvertes": 39,
+      "tres_vulnerables_couvertes": "13/16",
+      "gain_population_vs_actuel": 95319,
+      "mmad_par_1000_hab_gagnes": 0.692,
+      "imbrique_dans_scenario_suivant": null
+    }
+  ],
+  "robustesse_S2": [
+    {
+      "site_id": "C05",
+      "frequence_selection_S2": 1.0,
+      "commune": "Bni Smih"
+    },
+    {
+      "site_id": "C07",
+      "frequence_selection_S2": 1.0,
+      "commune": "Iounane"
+    },
+    {
+      "site_id": "C09",
+      "frequence_selection_S2": 1.0,
+      "commune": "Mansoura"
+    },
+    {
+      "site_id": "C14",
+      "frequence_selection_S2": 0.845,
+      "commune": "Bni Quolla"
+    },
+    {
+      "site_id": "C12",
+      "frequence_selection_S2": 0.11,
+      "commune": "Asjen"
+    },
+    {
+      "site_id": "C10",
+      "frequence_selection_S2": 0.045,
+      "commune": "Oued Malha"
+    }
+  ]
+}

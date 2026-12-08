@@ -1,0 +1,814 @@
+{
+  "method": "paired seeded comparison; identical simulated latent probabilities and Bernoulli outcomes per seed; greedy budgeted coverage heuristic",
+  "data_status": "HCP populations real; covariates partly proxies; outcomes, latent risk, speeds, mobile costs and service are simulated/assumed",
+  "budget_global_mmad": 30.0,
+  "horizon_years": 5,
+  "mobile_units": 1,
+  "fixed_capex_mmad_per_candidate": 10.0,
+  "fixed_opex_annual_rate_assumed": 0.08,
+  "mobile_lifecycle_cost_mmad_per_unit": 6.3,
+  "seeds": 2,
+  "paired": true,
+  "arms": {
+    "A": "fixed only",
+    "B": "fixed + mobile, no learning",
+    "C": "fixed + mobile, random information sampling and learning",
+    "D": "fixed + mobile, active learning"
+  },
+  "summary": {
+    "A": {
+      "weighted_coverage": {
+        "mean": 0.01385004874216124,
+        "std": 0.0,
+        "ci95_low": 0.01385004874216124,
+        "ci95_high": 0.01385004874216124
+      },
+      "total_cost_mmad": {
+        "mean": 25.2,
+        "std": 0.0,
+        "ci95_low": 25.2,
+        "ci95_high": 25.2
+      },
+      "equity_q10_commune_coverage": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "equity_gap_commune_coverage": {
+        "mean": 0.2839396628216504,
+        "std": 0.0,
+        "ci95_low": 0.2839396628216504,
+        "ci95_high": 0.2839396628216504
+      },
+      "uncertainty_before": {
+        "mean": 0.08333333333333333,
+        "std": 0.0,
+        "ci95_low": 0.08333333333333333,
+        "ci95_high": 0.08333333333333333
+      },
+      "uncertainty_after": {
+        "mean": 0.08333333333333333,
+        "std": 0.0,
+        "ci95_low": 0.08333333333333333,
+        "ci95_high": 0.08333333333333333
+      },
+      "predictive_dispersion_before": {
+        "mean": 0.23103217102593548,
+        "std": 0.0,
+        "ci95_low": 0.23103217102593548,
+        "ci95_high": 0.23103217102593548
+      },
+      "predictive_dispersion_after": {
+        "mean": 0.23103217102593548,
+        "std": 0.0,
+        "ci95_low": 0.23103217102593548,
+        "ci95_high": 0.23103217102593548
+      },
+      "brier": {
+        "mean": 0.24414948976445883,
+        "std": 0.011917425718886524,
+        "ci95_low": 0.1370756678600573,
+        "ci95_high": 0.35122331166886034
+      },
+      "decision_regret": {
+        "mean": 0.0068695215187763396,
+        "std": 5.5025058124357286e-05,
+        "ci95_low": 0.00637514098619625,
+        "ci95_high": 0.007363902051356429
+      },
+      "decision_voi_vs_random": {
+        "mean": -9.005524344259021e-05,
+        "std": 0.00027362976032279296,
+        "ci95_low": -0.0025485210997151357,
+        "ci95_high": 0.0023684106128299552
+      },
+      "decision_voi_vs_no_learning": {
+        "mean": -0.0046859318838692494,
+        "std": 0.00010975471381157316,
+        "ci95_low": -0.005672038863433201,
+        "ci95_high": -0.003699824904305298
+      },
+      "fixed_site_changes_vs_reference_arm": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0
+      }
+    },
+    "B": {
+      "weighted_coverage": {
+        "mean": 0.026796548763986086,
+        "std": 0.0,
+        "ci95_low": 0.026796548763986086,
+        "ci95_high": 0.026796548763986086
+      },
+      "total_cost_mmad": {
+        "mean": 17.5,
+        "std": 0.0,
+        "ci95_low": 17.5,
+        "ci95_high": 17.5
+      },
+      "equity_q10_commune_coverage": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "equity_gap_commune_coverage": {
+        "mean": 0.2839396628216504,
+        "std": 0.0,
+        "ci95_low": 0.2839396628216504,
+        "ci95_high": 0.2839396628216504
+      },
+      "uncertainty_before": {
+        "mean": 0.08333333333333333,
+        "std": 0.0,
+        "ci95_low": 0.08333333333333333,
+        "ci95_high": 0.08333333333333333
+      },
+      "uncertainty_after": {
+        "mean": 0.08333333333333333,
+        "std": 0.0,
+        "ci95_low": 0.08333333333333333,
+        "ci95_high": 0.08333333333333333
+      },
+      "predictive_dispersion_before": {
+        "mean": 0.23103217102593548,
+        "std": 0.0,
+        "ci95_low": 0.23103217102593548,
+        "ci95_high": 0.23103217102593548
+      },
+      "predictive_dispersion_after": {
+        "mean": 0.23103217102593548,
+        "std": 0.0,
+        "ci95_low": 0.23103217102593548,
+        "ci95_high": 0.23103217102593548
+      },
+      "brier": {
+        "mean": 0.24414948976445883,
+        "std": 0.011917425718886524,
+        "ci95_low": 0.1370756678600573,
+        "ci95_high": 0.35122331166886034
+      },
+      "decision_regret": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "decision_voi_vs_random": {
+        "mean": -9.005524344259021e-05,
+        "std": 0.00027362976032279296,
+        "ci95_low": -0.0025485210997151357,
+        "ci95_high": 0.0023684106128299552
+      },
+      "decision_voi_vs_no_learning": {
+        "mean": -0.0046859318838692494,
+        "std": 0.00010975471381157316,
+        "ci95_low": -0.005672038863433201,
+        "ci95_high": -0.003699824904305298
+      },
+      "fixed_site_changes_vs_reference_arm": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      }
+    },
+    "C": {
+      "weighted_coverage": {
+        "mean": 0.018532933696110813,
+        "std": 0.0013220506828627116,
+        "ci95_low": 0.0066547795792282205,
+        "ci95_high": 0.030411087812993405
+      },
+      "total_cost_mmad": {
+        "mean": 17.5,
+        "std": 0.0,
+        "ci95_low": 17.5,
+        "ci95_high": 17.5
+      },
+      "equity_q10_commune_coverage": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "equity_gap_commune_coverage": {
+        "mean": 0.2839396628216504,
+        "std": 0.0,
+        "ci95_low": 0.2839396628216504,
+        "ci95_high": 0.2839396628216504
+      },
+      "uncertainty_before": {
+        "mean": 0.08333333333333333,
+        "std": 0.0,
+        "ci95_low": 0.08333333333333333,
+        "ci95_high": 0.08333333333333333
+      },
+      "uncertainty_after": {
+        "mean": 0.0831933107648235,
+        "std": 3.672363007952045e-05,
+        "ci95_low": 0.08286336203935453,
+        "ci95_high": 0.08352325949029248
+      },
+      "predictive_dispersion_before": {
+        "mean": 0.23103217102593548,
+        "std": 0.0,
+        "ci95_low": 0.23103217102593548,
+        "ci95_high": 0.23103217102593548
+      },
+      "predictive_dispersion_after": {
+        "mean": 0.22028984638726828,
+        "std": 0.005972548301514832,
+        "ci95_low": 0.1666286289199455,
+        "ci95_high": 0.27395106385459106
+      },
+      "brier": {
+        "mean": 0.2652770733790609,
+        "std": 0.008784090698075094,
+        "ci95_low": 0.18635514970327563,
+        "ci95_high": 0.34419899705484625
+      },
+      "decision_regret": {
+        "mean": 0.004595876640426659,
+        "std": 0.00016387504651121983,
+        "ci95_low": 0.0031235177637180655,
+        "ci95_high": 0.006068235517135253
+      },
+      "decision_voi_vs_random": {
+        "mean": -9.005524344259021e-05,
+        "std": 0.00027362976032279296,
+        "ci95_low": -0.0025485210997151357,
+        "ci95_high": 0.0023684106128299552
+      },
+      "decision_voi_vs_no_learning": {
+        "mean": -0.0046859318838692494,
+        "std": 0.00010975471381157316,
+        "ci95_low": -0.005672038863433201,
+        "ci95_high": -0.003699824904305298
+      },
+      "fixed_site_changes_vs_reference_arm": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      }
+    },
+    "D": {
+      "weighted_coverage": {
+        "mean": 0.017043024050982847,
+        "std": 9.362382267743667e-05,
+        "ci95_low": 0.01620184737811412,
+        "ci95_high": 0.017884200723851572
+      },
+      "total_cost_mmad": {
+        "mean": 17.5,
+        "std": 0.0,
+        "ci95_low": 17.5,
+        "ci95_high": 17.5
+      },
+      "equity_q10_commune_coverage": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "equity_gap_commune_coverage": {
+        "mean": 0.2839396628216504,
+        "std": 0.0,
+        "ci95_low": 0.2839396628216504,
+        "ci95_high": 0.2839396628216504
+      },
+      "uncertainty_before": {
+        "mean": 0.08333333333333333,
+        "std": 0.0,
+        "ci95_low": 0.08333333333333333,
+        "ci95_high": 0.08333333333333333
+      },
+      "uncertainty_after": {
+        "mean": 0.08323469714385484,
+        "std": 2.6006617410388855e-06,
+        "ci95_low": 0.08321133112516406,
+        "ci95_high": 0.08325806316254562
+      },
+      "predictive_dispersion_before": {
+        "mean": 0.23103217102593548,
+        "std": 0.0,
+        "ci95_low": 0.23103217102593548,
+        "ci95_high": 0.23103217102593548
+      },
+      "predictive_dispersion_after": {
+        "mean": 0.22222162919314759,
+        "std": 0.0,
+        "ci95_low": 0.22222162919314759,
+        "ci95_high": 0.22222162919314759
+      },
+      "brier": {
+        "mean": 0.29417191956451005,
+        "std": 0.005215314657737978,
+        "ci95_low": 0.24731417645703077,
+        "ci95_high": 0.3410296626719893
+      },
+      "decision_regret": {
+        "mean": 0.0046859318838692494,
+        "std": 0.00010975471381157316,
+        "ci95_low": 0.003699824904305298,
+        "ci95_high": 0.005672038863433201
+      },
+      "decision_voi_vs_random": {
+        "mean": -9.005524344259021e-05,
+        "std": 0.00027362976032279296,
+        "ci95_low": -0.0025485210997151357,
+        "ci95_high": 0.0023684106128299552
+      },
+      "decision_voi_vs_no_learning": {
+        "mean": -0.0046859318838692494,
+        "std": 0.00010975471381157316,
+        "ci95_low": -0.005672038863433201,
+        "ci95_high": -0.003699824904305298
+      },
+      "fixed_site_changes_vs_reference_arm": {
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      }
+    }
+  },
+  "area_uncertainty": {
+    "A": {
+      "before": {
+        "Ain Beida": 0.08333333333333334,
+        "Amtar": 0.08333333333333333,
+        "Asjen": 0.08333333333333336,
+        "Bab Berred": 0.08333333333333331,
+        "Bab Taza": 0.08333333333333333,
+        "Bni Ahmed Cherqia": 0.08333333333333333,
+        "Bni Ahmed Gharbia": 0.08333333333333333,
+        "Bni Bouzra": 0.08333333333333334,
+        "Bni Darkoul": 0.0833333333333333,
+        "Bni Faghloum": 0.08333333333333333,
+        "Bni Mansour": 0.08333333333333336,
+        "Bni Quolla": 0.08333333333333334,
+        "Bni Rzine": 0.08333333333333331,
+        "Bni Salah": 0.08333333333333334,
+        "Bni Selmane": 0.08333333333333331,
+        "Bni Smih": 0.08333333333333334,
+        "Brikcha": 0.08333333333333333,
+        "Chefchaouen": 0.08333333333333333,
+        "Derdara": 0.0833333333333333,
+        "Fifi": 0.08333333333333333,
+        "Iounane": 0.08333333333333334,
+        "Kalaat Bouqorra": 0.08333333333333333,
+        "Laghdir": 0.08333333333333333,
+        "Lamjaara": 0.08333333333333333,
+        "M'tioua": 0.08333333333333331,
+        "Mansoura": 0.08333333333333331,
+        "Masmouda": 0.0833333333333333,
+        "Moqrissat": 0.08333333333333334,
+        "Mzefroune": 0.08333333333333331,
+        "Ouannana": 0.08333333333333334,
+        "Ouaouzgane": 0.08333333333333334,
+        "Oued Malha": 0.08333333333333333,
+        "Ouezzane": 0.08333333333333333,
+        "Sidi Ahmed Cherif": 0.08333333333333333,
+        "Sidi Bousber": 0.08333333333333333,
+        "Sidi Redouane": 0.08333333333333333,
+        "Steha": 0.08333333333333331,
+        "Talambote": 0.08333333333333331,
+        "Tamorot": 0.08333333333333331,
+        "Tanaqoub": 0.08333333333333331,
+        "Tassift": 0.08333333333333334,
+        "Teroual": 0.08333333333333334,
+        "Tizgane": 0.08333333333333331,
+        "Zghira": 0.08333333333333333,
+        "Zoumi": 0.08333333333333333
+      },
+      "after": {
+        "Ain Beida": 0.08333333333333334,
+        "Amtar": 0.08333333333333333,
+        "Asjen": 0.08333333333333336,
+        "Bab Berred": 0.08333333333333331,
+        "Bab Taza": 0.08333333333333333,
+        "Bni Ahmed Cherqia": 0.08333333333333333,
+        "Bni Ahmed Gharbia": 0.08333333333333333,
+        "Bni Bouzra": 0.08333333333333334,
+        "Bni Darkoul": 0.0833333333333333,
+        "Bni Faghloum": 0.08333333333333333,
+        "Bni Mansour": 0.08333333333333336,
+        "Bni Quolla": 0.08333333333333334,
+        "Bni Rzine": 0.08333333333333331,
+        "Bni Salah": 0.08333333333333334,
+        "Bni Selmane": 0.08333333333333331,
+        "Bni Smih": 0.08333333333333334,
+        "Brikcha": 0.08333333333333333,
+        "Chefchaouen": 0.08333333333333333,
+        "Derdara": 0.0833333333333333,
+        "Fifi": 0.08333333333333333,
+        "Iounane": 0.08333333333333334,
+        "Kalaat Bouqorra": 0.08333333333333333,
+        "Laghdir": 0.08333333333333333,
+        "Lamjaara": 0.08333333333333333,
+        "M'tioua": 0.08333333333333331,
+        "Mansoura": 0.08333333333333331,
+        "Masmouda": 0.0833333333333333,
+        "Moqrissat": 0.08333333333333334,
+        "Mzefroune": 0.08333333333333331,
+        "Ouannana": 0.08333333333333334,
+        "Ouaouzgane": 0.08333333333333334,
+        "Oued Malha": 0.08333333333333333,
+        "Ouezzane": 0.08333333333333333,
+        "Sidi Ahmed Cherif": 0.08333333333333333,
+        "Sidi Bousber": 0.08333333333333333,
+        "Sidi Redouane": 0.08333333333333333,
+        "Steha": 0.08333333333333331,
+        "Talambote": 0.08333333333333331,
+        "Tamorot": 0.08333333333333331,
+        "Tanaqoub": 0.08333333333333331,
+        "Tassift": 0.08333333333333334,
+        "Teroual": 0.08333333333333334,
+        "Tizgane": 0.08333333333333331,
+        "Zghira": 0.08333333333333333,
+        "Zoumi": 0.08333333333333333
+      }
+    },
+    "B": {
+      "before": {
+        "Ain Beida": 0.08333333333333334,
+        "Amtar": 0.08333333333333333,
+        "Asjen": 0.08333333333333336,
+        "Bab Berred": 0.08333333333333331,
+        "Bab Taza": 0.08333333333333333,
+        "Bni Ahmed Cherqia": 0.08333333333333333,
+        "Bni Ahmed Gharbia": 0.08333333333333333,
+        "Bni Bouzra": 0.08333333333333334,
+        "Bni Darkoul": 0.0833333333333333,
+        "Bni Faghloum": 0.08333333333333333,
+        "Bni Mansour": 0.08333333333333336,
+        "Bni Quolla": 0.08333333333333334,
+        "Bni Rzine": 0.08333333333333331,
+        "Bni Salah": 0.08333333333333334,
+        "Bni Selmane": 0.08333333333333331,
+        "Bni Smih": 0.08333333333333334,
+        "Brikcha": 0.08333333333333333,
+        "Chefchaouen": 0.08333333333333333,
+        "Derdara": 0.0833333333333333,
+        "Fifi": 0.08333333333333333,
+        "Iounane": 0.08333333333333334,
+        "Kalaat Bouqorra": 0.08333333333333333,
+        "Laghdir": 0.08333333333333333,
+        "Lamjaara": 0.08333333333333333,
+        "M'tioua": 0.08333333333333331,
+        "Mansoura": 0.08333333333333331,
+        "Masmouda": 0.0833333333333333,
+        "Moqrissat": 0.08333333333333334,
+        "Mzefroune": 0.08333333333333331,
+        "Ouannana": 0.08333333333333334,
+        "Ouaouzgane": 0.08333333333333334,
+        "Oued Malha": 0.08333333333333333,
+        "Ouezzane": 0.08333333333333333,
+        "Sidi Ahmed Cherif": 0.08333333333333333,
+        "Sidi Bousber": 0.08333333333333333,
+        "Sidi Redouane": 0.08333333333333333,
+        "Steha": 0.08333333333333331,
+        "Talambote": 0.08333333333333331,
+        "Tamorot": 0.08333333333333331,
+        "Tanaqoub": 0.08333333333333331,
+        "Tassift": 0.08333333333333334,
+        "Teroual": 0.08333333333333334,
+        "Tizgane": 0.08333333333333331,
+        "Zghira": 0.08333333333333333,
+        "Zoumi": 0.08333333333333333
+      },
+      "after": {
+        "Ain Beida": 0.08333333333333334,
+        "Amtar": 0.08333333333333333,
+        "Asjen": 0.08333333333333336,
+        "Bab Berred": 0.08333333333333331,
+        "Bab Taza": 0.08333333333333333,
+        "Bni Ahmed Cherqia": 0.08333333333333333,
+        "Bni Ahmed Gharbia": 0.08333333333333333,
+        "Bni Bouzra": 0.08333333333333334,
+        "Bni Darkoul": 0.0833333333333333,
+        "Bni Faghloum": 0.08333333333333333,
+        "Bni Mansour": 0.08333333333333336,
+        "Bni Quolla": 0.08333333333333334,
+        "Bni Rzine": 0.08333333333333331,
+        "Bni Salah": 0.08333333333333334,
+        "Bni Selmane": 0.08333333333333331,
+        "Bni Smih": 0.08333333333333334,
+        "Brikcha": 0.08333333333333333,
+        "Chefchaouen": 0.08333333333333333,
+        "Derdara": 0.0833333333333333,
+        "Fifi": 0.08333333333333333,
+        "Iounane": 0.08333333333333334,
+        "Kalaat Bouqorra": 0.08333333333333333,
+        "Laghdir": 0.08333333333333333,
+        "Lamjaara": 0.08333333333333333,
+        "M'tioua": 0.08333333333333331,
+        "Mansoura": 0.08333333333333331,
+        "Masmouda": 0.0833333333333333,
+        "Moqrissat": 0.08333333333333334,
+        "Mzefroune": 0.08333333333333331,
+        "Ouannana": 0.08333333333333334,
+        "Ouaouzgane": 0.08333333333333334,
+        "Oued Malha": 0.08333333333333333,
+        "Ouezzane": 0.08333333333333333,
+        "Sidi Ahmed Cherif": 0.08333333333333333,
+        "Sidi Bousber": 0.08333333333333333,
+        "Sidi Redouane": 0.08333333333333333,
+        "Steha": 0.08333333333333331,
+        "Talambote": 0.08333333333333331,
+        "Tamorot": 0.08333333333333331,
+        "Tanaqoub": 0.08333333333333331,
+        "Tassift": 0.08333333333333334,
+        "Teroual": 0.08333333333333334,
+        "Tizgane": 0.08333333333333331,
+        "Zghira": 0.08333333333333333,
+        "Zoumi": 0.08333333333333333
+      }
+    },
+    "C": {
+      "before": {
+        "Ain Beida": 0.08333333333333334,
+        "Amtar": 0.08333333333333333,
+        "Asjen": 0.08333333333333336,
+        "Bab Berred": 0.08333333333333331,
+        "Bab Taza": 0.08333333333333333,
+        "Bni Ahmed Cherqia": 0.08333333333333333,
+        "Bni Ahmed Gharbia": 0.08333333333333333,
+        "Bni Bouzra": 0.08333333333333334,
+        "Bni Darkoul": 0.0833333333333333,
+        "Bni Faghloum": 0.08333333333333333,
+        "Bni Mansour": 0.08333333333333336,
+        "Bni Quolla": 0.08333333333333334,
+        "Bni Rzine": 0.08333333333333331,
+        "Bni Salah": 0.08333333333333334,
+        "Bni Selmane": 0.08333333333333331,
+        "Bni Smih": 0.08333333333333334,
+        "Brikcha": 0.08333333333333333,
+        "Chefchaouen": 0.08333333333333333,
+        "Derdara": 0.0833333333333333,
+        "Fifi": 0.08333333333333333,
+        "Iounane": 0.08333333333333334,
+        "Kalaat Bouqorra": 0.08333333333333333,
+        "Laghdir": 0.08333333333333333,
+        "Lamjaara": 0.08333333333333333,
+        "M'tioua": 0.08333333333333331,
+        "Mansoura": 0.08333333333333331,
+        "Masmouda": 0.0833333333333333,
+        "Moqrissat": 0.08333333333333334,
+        "Mzefroune": 0.08333333333333331,
+        "Ouannana": 0.08333333333333334,
+        "Ouaouzgane": 0.08333333333333334,
+        "Oued Malha": 0.08333333333333333,
+        "Ouezzane": 0.08333333333333333,
+        "Sidi Ahmed Cherif": 0.08333333333333333,
+        "Sidi Bousber": 0.08333333333333333,
+        "Sidi Redouane": 0.08333333333333333,
+        "Steha": 0.08333333333333331,
+        "Talambote": 0.08333333333333331,
+        "Tamorot": 0.08333333333333331,
+        "Tanaqoub": 0.08333333333333331,
+        "Tassift": 0.08333333333333334,
+        "Teroual": 0.08333333333333334,
+        "Tizgane": 0.08333333333333331,
+        "Zghira": 0.08333333333333333,
+        "Zoumi": 0.08333333333333333
+      },
+      "after": {
+        "Ain Beida": 0.08333333333333334,
+        "Amtar": 0.08333333333333333,
+        "Asjen": 0.08333333333333336,
+        "Bab Berred": 0.08321264824619307,
+        "Bab Taza": 0.08333333333333333,
+        "Bni Ahmed Cherqia": 0.08333333333333333,
+        "Bni Ahmed Gharbia": 0.08333333333333333,
+        "Bni Bouzra": 0.08333333333333334,
+        "Bni Darkoul": 0.0833333333333333,
+        "Bni Faghloum": 0.08333333333333333,
+        "Bni Mansour": 0.08333333333333336,
+        "Bni Quolla": 0.08333333333333334,
+        "Bni Rzine": 0.08262960947524703,
+        "Bni Salah": 0.08333333333333334,
+        "Bni Selmane": 0.08333333333333331,
+        "Bni Smih": 0.08333333333333334,
+        "Brikcha": 0.08333333333333333,
+        "Chefchaouen": 0.08333333333333333,
+        "Derdara": 0.0833333333333333,
+        "Fifi": 0.08333333333333333,
+        "Iounane": 0.0815122601826203,
+        "Kalaat Bouqorra": 0.08333333333333333,
+        "Laghdir": 0.08333333333333333,
+        "Lamjaara": 0.08333333333333333,
+        "M'tioua": 0.08333333333333331,
+        "Mansoura": 0.08273777252041334,
+        "Masmouda": 0.0833333333333333,
+        "Moqrissat": 0.08333333333333334,
+        "Mzefroune": 0.08333333333333331,
+        "Ouannana": 0.08333333333333334,
+        "Ouaouzgane": 0.08333333333333334,
+        "Oued Malha": 0.0814722797331493,
+        "Ouezzane": 0.08333333333333333,
+        "Sidi Ahmed Cherif": 0.08333333333333333,
+        "Sidi Bousber": 0.08333333333333333,
+        "Sidi Redouane": 0.08333333333333333,
+        "Steha": 0.08333333333333331,
+        "Talambote": 0.08333333333333331,
+        "Tamorot": 0.08269093357517793,
+        "Tanaqoub": 0.08333333333333331,
+        "Tassift": 0.08333333333333334,
+        "Teroual": 0.08333333333333334,
+        "Tizgane": 0.08333333333333331,
+        "Zghira": 0.08333333333333333,
+        "Zoumi": 0.08333333333333333
+      }
+    },
+    "D": {
+      "before": {
+        "Ain Beida": 0.08333333333333334,
+        "Amtar": 0.08333333333333333,
+        "Asjen": 0.08333333333333336,
+        "Bab Berred": 0.08333333333333331,
+        "Bab Taza": 0.08333333333333333,
+        "Bni Ahmed Cherqia": 0.08333333333333333,
+        "Bni Ahmed Gharbia": 0.08333333333333333,
+        "Bni Bouzra": 0.08333333333333334,
+        "Bni Darkoul": 0.0833333333333333,
+        "Bni Faghloum": 0.08333333333333333,
+        "Bni Mansour": 0.08333333333333336,
+        "Bni Quolla": 0.08333333333333334,
+        "Bni Rzine": 0.08333333333333331,
+        "Bni Salah": 0.08333333333333334,
+        "Bni Selmane": 0.08333333333333331,
+        "Bni Smih": 0.08333333333333334,
+        "Brikcha": 0.08333333333333333,
+        "Chefchaouen": 0.08333333333333333,
+        "Derdara": 0.0833333333333333,
+        "Fifi": 0.08333333333333333,
+        "Iounane": 0.08333333333333334,
+        "Kalaat Bouqorra": 0.08333333333333333,
+        "Laghdir": 0.08333333333333333,
+        "Lamjaara": 0.08333333333333333,
+        "M'tioua": 0.08333333333333331,
+        "Mansoura": 0.08333333333333331,
+        "Masmouda": 0.0833333333333333,
+        "Moqrissat": 0.08333333333333334,
+        "Mzefroune": 0.08333333333333331,
+        "Ouannana": 0.08333333333333334,
+        "Ouaouzgane": 0.08333333333333334,
+        "Oued Malha": 0.08333333333333333,
+        "Ouezzane": 0.08333333333333333,
+        "Sidi Ahmed Cherif": 0.08333333333333333,
+        "Sidi Bousber": 0.08333333333333333,
+        "Sidi Redouane": 0.08333333333333333,
+        "Steha": 0.08333333333333331,
+        "Talambote": 0.08333333333333331,
+        "Tamorot": 0.08333333333333331,
+        "Tanaqoub": 0.08333333333333331,
+        "Tassift": 0.08333333333333334,
+        "Teroual": 0.08333333333333334,
+        "Tizgane": 0.08333333333333331,
+        "Zghira": 0.08333333333333333,
+        "Zoumi": 0.08333333333333333
+      },
+      "after": {
+        "Ain Beida": 0.08333333333333334,
+        "Amtar": 0.08333333333333333,
+        "Asjen": 0.08333333333333336,
+        "Bab Berred": 0.08333333333333331,
+        "Bab Taza": 0.08333333333333333,
+        "Bni Ahmed Cherqia": 0.08333333333333333,
+        "Bni Ahmed Gharbia": 0.08333333333333333,
+        "Bni Bouzra": 0.08333333333333334,
+        "Bni Darkoul": 0.0833333333333333,
+        "Bni Faghloum": 0.08333333333333333,
+        "Bni Mansour": 0.08333333333333336,
+        "Bni Quolla": 0.08333333333333334,
+        "Bni Rzine": 0.08333333333333331,
+        "Bni Salah": 0.08333333333333334,
+        "Bni Selmane": 0.08333333333333331,
+        "Bni Smih": 0.08333333333333334,
+        "Brikcha": 0.08333333333333333,
+        "Chefchaouen": 0.08333333333333333,
+        "Derdara": 0.0833333333333333,
+        "Fifi": 0.08333333333333333,
+        "Iounane": 0.08333333333333334,
+        "Kalaat Bouqorra": 0.08333333333333333,
+        "Laghdir": 0.08333333333333333,
+        "Lamjaara": 0.08333333333333333,
+        "M'tioua": 0.08333333333333331,
+        "Mansoura": 0.07832138104391541,
+        "Masmouda": 0.0833333333333333,
+        "Moqrissat": 0.08333333333333334,
+        "Mzefroune": 0.08333333333333331,
+        "Ouannana": 0.08333333333333334,
+        "Ouaouzgane": 0.08333333333333334,
+        "Oued Malha": 0.08333333333333333,
+        "Ouezzane": 0.08333333333333333,
+        "Sidi Ahmed Cherif": 0.08333333333333333,
+        "Sidi Bousber": 0.08333333333333333,
+        "Sidi Redouane": 0.08333333333333333,
+        "Steha": 0.08333333333333331,
+        "Talambote": 0.08333333333333331,
+        "Tamorot": 0.08333333333333331,
+        "Tanaqoub": 0.08333333333333331,
+        "Tassift": 0.08333333333333334,
+        "Teroual": 0.08333333333333334,
+        "Tizgane": 0.08333333333333331,
+        "Zghira": 0.08333333333333333,
+        "Zoumi": 0.08333333333333333
+      }
+    }
+  },
+  "decision_value_of_information": {
+    "random_vs_no_learning": {
+      "mean": -0.004595876640426659,
+      "std": 0.00016387504651121983,
+      "ci95_low": -0.006068235517135253,
+      "ci95_high": -0.0031235177637180655
+    },
+    "active_vs_random": {
+      "mean": -9.005524344259021e-05,
+      "std": 0.00027362976032279296,
+      "ci95_low": -0.0025485210997151357,
+      "ci95_high": 0.0023684106128299552
+    },
+    "active_vs_no_learning": {
+      "mean": -0.0046859318838692494,
+      "std": 0.00010975471381157316,
+      "ci95_low": -0.005672038863433201,
+      "ci95_high": -0.003699824904305298
+    }
+  },
+  "eclaireur_observations_for_twin": {
+    "status": "synthetic_only_example_seed_not_field_observation",
+    "seed": 8124,
+    "rows": [
+      {
+        "douar_id": "1510615203008",
+        "commune": "Mansoura",
+        "n": 1,
+        "positive": 0,
+        "source_status": "simulated",
+        "source": "seeded_ECLAIREUR_benchmark",
+        "scenario_seed": 8124
+      },
+      {
+        "douar_id": "1510615204006",
+        "commune": "Mansoura",
+        "n": 1,
+        "positive": 1,
+        "source_status": "simulated",
+        "source": "seeded_ECLAIREUR_benchmark",
+        "scenario_seed": 8124
+      },
+      {
+        "douar_id": "1510615204003",
+        "commune": "Mansoura",
+        "n": 1,
+        "positive": 1,
+        "source_status": "simulated",
+        "source": "seeded_ECLAIREUR_benchmark",
+        "scenario_seed": 8124
+      },
+      {
+        "douar_id": "1510615208016",
+        "commune": "Mansoura",
+        "n": 1,
+        "positive": 0,
+        "source_status": "simulated",
+        "source": "seeded_ECLAIREUR_benchmark",
+        "scenario_seed": 8124
+      },
+      {
+        "douar_id": "1510615203002",
+        "commune": "Mansoura",
+        "n": 1,
+        "positive": 1,
+        "source_status": "simulated",
+        "source": "seeded_ECLAIREUR_benchmark",
+        "scenario_seed": 8124
+      },
+      {
+        "douar_id": "1510615204020",
+        "commune": "Mansoura",
+        "n": 1,
+        "positive": 1,
+        "source_status": "simulated",
+        "source": "seeded_ECLAIREUR_benchmark",
+        "scenario_seed": 8124
+      }
+    ]
+  },
+  "per_seed_csv": "results/v3/eclaireur_4_strategies_per_seed.csv",
+  "limitations": [
+    "No clinical outcomes available: all latent outcomes are synthetic.",
+    "Coverage is an opportunity proxy; not observed service utilization.",
+    "Decision regret is relative to the best arm in this simulation, not an oracle with complete data.",
+    "The location model is logistic and trained only on a small simulated sample; Brier may worsen.",
+    "Greedy site selection and grouped mobile service are a simplified joint budget heuristic; fleet routes are optimized separately by a nearest-next heuristic."
+  ]
+}

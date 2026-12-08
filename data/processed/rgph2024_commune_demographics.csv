@@ -1,0 +1,46 @@
+commune,province,code_hcp,population_legale_2024,population_municipale_2024,population_urbaine_legale_2024,population_rurale_legale_2024,hommes_pct,femmes_pct,age_0_4_ans_pct,age_5_9_ans_pct,age_10_14_ans_pct,age_15_19_ans_pct,age_20_24_ans_pct,age_25_29_ans_pct,age_30_34_ans_pct,age_35_39_ans_pct,age_40_44_ans_pct,age_45_49_ans_pct,age_50_54_ans_pct,age_55_59_ans_pct,age_60_64_ans_pct,age_65_69_ans_pct,age_70_74_ans_pct,age_75_ans_ou_plus_pct,statut_donnees,source_feuille
+Tizgane,Chefchaouen,01.151.07.13,12292,12287,,12292.0,51.5,48.5,9.4,10.4,11.1,8.6,7.6,7.9,7.4,7.6,6.3,4.8,4.2,3.4,3.8,2.5,2.0,3.1,source_officielle_HCP_RGPH2024,Population
+Steha,Chefchaouen,01.151.07.07,11452,10896,,11452.0,53.2,46.8,9.1,10.6,10.8,9.8,7.3,7.3,7.8,7.2,6.2,4.9,4.6,3.6,3.6,2.5,2.0,2.8,source_officielle_HCP_RGPH2024,Population
+Bni Bouzra,Chefchaouen,01.151.07.01,15888,15888,,15888.0,50.0,50.0,9.3,11.4,10.5,9.0,7.7,8.1,7.9,7.2,6.1,4.9,3.9,3.6,3.5,2.3,1.7,2.7,source_officielle_HCP_RGPH2024,Population
+Amtar,Chefchaouen,01.151.09.01,8568,8568,,8568.0,50.6,49.4,8.5,10.4,10.8,9.4,7.5,8.0,8.0,7.1,5.3,5.4,4.4,4.1,3.7,2.5,2.1,3.0,source_officielle_HCP_RGPH2024,Population
+Moqrissat,Ouezzane,01.405.09.09,9413,9413,2007.0,7406.0,51.4,48.6,6.4,8.6,9.3,8.6,6.4,5.9,6.9,7.1,7.0,6.8,6.2,4.3,4.7,3.8,3.5,4.5,source_officielle_HCP_RGPH2024,Population
+Zoumi,Ouezzane,01.405.11.11,36573,36573,4662.0,31911.0,51.8,48.2,7.1,8.4,10.3,10.1,7.0,5.3,6.9,7.7,7.5,6.1,5.0,4.0,4.6,3.5,2.9,3.6,source_officielle_HCP_RGPH2024,Population
+Kalaat Bouqorra,Ouezzane,01.405.11.07,13999,13999,,13999.0,52.4,47.6,6.8,8.9,10.3,10.4,7.4,5.4,6.8,8.1,7.7,6.2,5.2,3.7,3.9,3.3,2.4,3.4,source_officielle_HCP_RGPH2024,Population
+Fifi,Chefchaouen,01.151.05.11,6762,6762,,6762.0,51.1,48.9,6.9,8.8,10.2,9.2,6.9,6.2,6.9,8.1,7.6,6.8,5.0,4.2,4.0,3.2,2.2,3.7,source_officielle_HCP_RGPH2024,Population
+Bni Salah,Chefchaouen,01.151.05.07,10535,10535,,10535.0,53.8,46.2,11.0,11.1,11.7,9.0,8.6,8.4,8.8,7.6,5.5,3.9,3.5,2.8,3.0,1.7,1.5,1.9,source_officielle_HCP_RGPH2024,Population
+Tanaqoub,Chefchaouen,01.151.05.15,8097,8097,,8097.0,53.9,46.1,8.9,9.3,11.2,9.6,7.7,7.1,7.7,7.4,6.3,5.0,4.6,3.7,3.5,2.4,2.5,3.2,source_officielle_HCP_RGPH2024,Population
+Laghdir,Chefchaouen,01.151.05.13,6454,6454,,6454.0,51.8,48.2,8.6,10.2,11.8,9.7,6.8,5.2,6.7,6.9,6.5,6.1,4.7,3.5,4.0,3.1,2.6,3.6,source_officielle_HCP_RGPH2024,Population
+Ain Beida,Ouezzane,01.405.09.01,10368,10359,,10368.0,51.7,48.3,6.8,8.9,10.3,9.9,6.6,5.2,6.2,7.4,7.4,6.5,6.0,4.3,4.3,3.4,2.9,3.9,source_officielle_HCP_RGPH2024,Population
+Brikcha,Ouezzane,01.405.09.05,8777,8777,1156.0,7621.0,51.2,48.8,6.1,7.8,9.3,9.1,5.4,5.0,6.4,7.7,7.6,7.4,6.1,4.7,5.7,4.0,3.0,4.8,source_officielle_HCP_RGPH2024,Population
+Asjen,Ouezzane,01.405.09.03,11479,11479,,11479.0,52.0,48.0,6.6,8.6,9.5,9.5,6.5,5.2,6.6,8.0,7.1,6.6,5.4,4.7,5.3,3.6,2.8,4.0,source_officielle_HCP_RGPH2024,Population
+Iounane,Chefchaouen,01.151.03.13,19494,19494,,19494.0,52.9,47.1,9.9,10.4,10.0,8.3,7.6,8.0,9.1,9.4,6.7,4.4,3.6,3.4,3.7,2.4,1.3,1.8,source_officielle_HCP_RGPH2024,Population
+Bni Mansour,Chefchaouen,01.151.11.03,16660,16660,,16660.0,52.5,47.5,10.0,11.7,12.2,10.1,8.1,8.0,8.3,7.2,5.2,4.6,3.8,2.9,2.6,2.0,1.4,1.9,source_officielle_HCP_RGPH2024,Population
+Bni Selmane,Chefchaouen,01.151.11.05,21413,21413,,21413.0,53.6,46.4,9.1,10.3,11.1,8.9,8.8,9.3,8.8,7.8,5.8,4.0,4.0,3.1,3.0,2.2,1.6,2.3,source_officielle_HCP_RGPH2024,Population
+Tassift,Chefchaouen,01.151.07.11,6924,6924,,6924.0,52.1,47.9,9.9,11.3,10.2,9.4,8.2,7.4,7.9,6.9,5.7,4.9,4.4,3.1,3.7,2.4,1.8,3.0,source_officielle_HCP_RGPH2024,Population
+Talambote,Chefchaouen,01.151.07.09,8007,8007,,8007.0,55.2,44.8,7.9,9.1,11.1,10.0,9.8,9.0,8.7,7.5,5.6,4.7,4.0,3.4,2.8,2.1,1.7,2.6,source_officielle_HCP_RGPH2024,Population
+Tamorot,Chefchaouen,01.151.03.23,24258,24258,,24258.0,52.4,47.6,10.0,10.1,10.6,7.9,7.7,8.1,9.0,9.0,7.1,4.9,3.8,3.0,3.3,2.2,1.6,1.7,source_officielle_HCP_RGPH2024,Population
+Ouaouzgane,Chefchaouen,01.151.09.19,12766,12766,,12766.0,53.4,46.6,10.3,11.9,10.5,8.3,6.8,7.6,8.4,8.3,6.6,4.6,3.9,3.7,3.7,2.4,1.5,1.5,source_officielle_HCP_RGPH2024,Population
+M'tioua,Chefchaouen,01.151.09.17,10336,10325,4471.0,5865.0,51.6,48.4,7.8,10.5,9.9,8.1,7.3,7.2,8.9,8.0,6.2,5.4,4.7,4.1,3.9,3.2,2.2,2.6,source_officielle_HCP_RGPH2024,Population
+Bni Smih,Chefchaouen,01.151.09.11,13918,13918,,13918.0,52.1,47.9,10.1,11.9,11.8,9.2,8.0,7.5,8.4,7.7,5.0,4.5,3.7,3.6,3.0,2.1,1.5,1.9,source_officielle_HCP_RGPH2024,Population
+Bni Rzine,Chefchaouen,01.151.09.09,16539,16539,,16539.0,52.0,48.0,9.6,10.6,9.7,8.2,7.7,7.8,9.0,8.5,6.4,5.2,4.0,3.8,3.8,2.1,1.6,2.1,source_officielle_HCP_RGPH2024,Population
+Bab Taza,Chefchaouen,01.151.05.01,29895,29895,6046.0,23849.0,53.1,46.9,8.9,10.5,10.8,8.5,8.0,8.4,9.0,8.2,6.3,4.8,3.9,3.3,3.6,2.0,1.6,2.2,source_officielle_HCP_RGPH2024,Population
+Bni Darkoul,Chefchaouen,01.151.05.03,13984,13984,,13984.0,54.1,45.9,8.8,10.2,10.7,8.6,8.1,7.7,8.1,8.1,6.0,5.0,4.7,3.3,3.5,2.3,2.0,2.9,source_officielle_HCP_RGPH2024,Population
+Bab Berred,Chefchaouen,01.151.03.03,24743,24742,5947.0,18796.0,53.9,46.1,8.7,9.4,9.5,7.5,7.5,8.6,9.6,9.4,7.3,5.3,4.1,3.4,3.4,2.2,1.6,2.4,source_officielle_HCP_RGPH2024,Population
+Oued Malha,Chefchaouen,01.151.06.21,12075,12075,,12075.0,52.9,47.1,9.1,10.2,11.3,9.5,7.4,7.1,7.4,8.0,6.8,5.9,4.6,3.3,3.2,2.1,1.8,2.4,source_officielle_HCP_RGPH2024,Population
+Bni Ahmed Cherqia,Chefchaouen,01.151.06.05,10800,10800,,10800.0,51.8,48.2,8.8,9.7,10.4,8.7,6.6,6.3,6.7,7.6,6.7,5.9,5.5,4.2,4.0,3.3,2.4,3.2,source_officielle_HCP_RGPH2024,Population
+Derdara,Chefchaouen,01.151.05.09,11276,11276,,11276.0,52.2,47.8,8.6,10.2,10.4,8.4,7.4,7.3,7.8,8.4,6.5,5.4,4.3,3.6,3.6,2.6,2.3,3.1,source_officielle_HCP_RGPH2024,Population
+Mzefroune,Ouezzane,01.405.07.07,6226,6226,,6226.0,49.1,50.9,7.3,8.0,8.5,9.2,5.2,4.3,5.4,7.6,7.5,6.0,6.2,5.3,5.9,4.4,4.0,5.1,source_officielle_HCP_RGPH2024,Population
+Masmouda,Ouezzane,01.405.07.05,14594,14594,,14594.0,51.1,48.9,6.5,8.3,9.0,9.1,6.2,4.8,6.0,7.6,7.0,6.3,6.0,5.1,5.9,4.3,3.5,4.5,source_officielle_HCP_RGPH2024,Population
+Ouezzane,Ouezzane,01.405.01.09,57737,57356,57737.0,,49.9,50.1,6.7,8.0,8.8,8.2,7.1,5.9,6.8,7.0,7.0,6.5,6.2,5.4,5.7,4.2,2.9,3.7,source_officielle_HCP_RGPH2024,Population
+Bni Quolla,Ouezzane,01.405.07.01,13551,13551,,13551.0,51.6,48.4,6.7,8.1,8.8,9.3,6.3,4.7,5.5,6.9,7.1,7.0,5.9,5.6,5.6,4.3,3.5,4.8,source_officielle_HCP_RGPH2024,Population
+Lamjaara,Ouezzane,01.405.13.03,19162,17088,4852.0,14310.0,49.5,50.5,8.3,9.6,10.1,8.7,6.6,5.8,6.7,7.6,6.6,6.3,4.7,4.7,4.7,3.3,2.6,3.7,source_officielle_HCP_RGPH2024,Population
+Sidi Ahmed Cherif,Ouezzane,01.405.13.11,7913,7913,,7913.0,48.8,51.2,7.2,8.6,9.9,9.4,5.5,4.0,5.3,6.2,7.1,6.0,5.8,5.5,5.6,4.3,3.5,6.1,source_officielle_HCP_RGPH2024,Population
+Sidi Bousber,Ouezzane,01.405.13.13,9671,9671,,9671.0,48.8,51.2,7.1,9.4,10.0,9.3,5.9,4.8,5.9,6.5,6.4,6.2,5.8,5.3,4.7,4.4,3.3,5.2,source_officielle_HCP_RGPH2024,Population
+Sidi Redouane,Ouezzane,01.405.07.15,17903,17903,4112.0,13791.0,48.9,51.1,7.2,9.5,10.0,9.2,6.3,4.3,5.5,6.7,7.0,6.2,5.8,4.9,5.0,4.4,3.3,4.7,source_officielle_HCP_RGPH2024,Population
+Ouannana,Ouezzane,01.405.13.09,12123,12123,,12123.0,51.0,49.0,8.1,8.8,8.9,9.0,7.5,5.9,7.3,7.7,6.3,5.7,4.0,4.7,5.3,3.9,2.8,3.9,source_officielle_HCP_RGPH2024,Population
+Teroual,Ouezzane,01.405.13.17,11673,11673,,11673.0,50.3,49.7,7.3,9.0,9.6,9.0,5.7,4.9,6.4,6.9,6.9,6.5,6.1,4.9,5.4,3.8,3.2,4.4,source_officielle_HCP_RGPH2024,Population
+Zghira,Ouezzane,01.405.13.19,13415,13415,,13415.0,48.9,51.1,7.0,9.4,10.5,9.4,6.3,4.7,5.7,6.7,6.8,5.9,6.3,4.7,5.4,3.4,3.3,4.5,source_officielle_HCP_RGPH2024,Population
+Bni Faghloum,Chefchaouen,01.151.05.05,9260,9260,,9260.0,53.0,47.0,8.2,9.3,10.6,9.1,8.3,7.9,8.4,8.1,6.2,5.4,4.4,3.3,3.8,2.4,2.0,2.4,source_officielle_HCP_RGPH2024,Population
+Bni Ahmed Gharbia,Chefchaouen,01.151.06.07,10623,10623,,10623.0,53.3,46.7,7.8,8.4,10.0,9.0,7.8,7.2,7.2,7.8,7.0,6.2,5.8,4.1,3.9,2.7,2.2,3.0,source_officielle_HCP_RGPH2024,Population
+Mansoura,Chefchaouen,01.151.06.15,13526,13526,,13526.0,53.4,46.6,9.3,10.6,11.3,9.6,7.5,6.7,7.5,7.5,6.9,5.5,4.9,3.0,3.4,2.3,1.8,2.2,source_officielle_HCP_RGPH2024,Population
+Chefchaouen,Chefchaouen,01.151.01.01,46168,46005,46168.0,,50.3,49.7,7.0,8.7,9.1,8.2,7.6,7.0,7.7,7.9,7.2,6.2,5.5,4.7,4.5,3.1,2.4,3.1,source_officielle_HCP_RGPH2024,Population

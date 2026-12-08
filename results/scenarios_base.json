@@ -1,0 +1,3049 @@
+{
+  "comparaison": [
+    {
+      "scenario_id": "S1",
+      "nom": "Ressources limitées",
+      "budget_mmad": 20.0,
+      "max_sites": 2,
+      "seuil_minutes": 20.0,
+      "sites_selectionnes": [
+        "C07",
+        "C09"
+      ],
+      "cout_total_mmad": 20.0,
+      "demande_couverte": 679134.0,
+      "demande_non_couverte": 138067.0,
+      "taux_couverture_demande": 0.831,
+      "population_couverte": 575661.0,
+      "population_non_couverte": 111629.0,
+      "taux_couverture_population": 0.8376,
+      "taux_demande_servie_capacitaire": null,
+      "communes_tres_vulnerables_non_couvertes": [
+        "CH05",
+        "CH15",
+        "CH22",
+        "CH27",
+        "OZ09"
+      ],
+      "zones_couvertes": 34,
+      "zones_forte_vulnerabilite_couvertes": 11,
+      "zones_forte_vulnerabilite": 16,
+      "taux_couverture_forte_vulnerabilite": 0.7488,
+      "gain_demande_couverte": 41435.0,
+      "zones_non_couvertes": [
+        "CH01",
+        "CH05",
+        "CH11",
+        "CH13",
+        "CH15",
+        "CH18",
+        "CH22",
+        "CH27",
+        "OZ01",
+        "OZ03",
+        "OZ09"
+      ],
+      "cout_par_1000_demandes_gagnees_mmad": 0.483
+    },
+    {
+      "scenario_id": "S2",
+      "nom": "Ressources intermédiaires",
+      "budget_mmad": 40.0,
+      "max_sites": 4,
+      "seuil_minutes": 20.0,
+      "sites_selectionnes": [
+        "C05",
+        "C07",
+        "C09",
+        "C14"
+      ],
+      "cout_total_mmad": 38.0,
+      "demande_couverte": 713043.0,
+      "demande_non_couverte": 104158.0,
+      "taux_couverture_demande": 0.8725,
+      "population_couverte": 603130.0,
+      "population_non_couverte": 84160.0,
+      "taux_couverture_population": 0.8775,
+      "taux_demande_servie_capacitaire": null,
+      "communes_tres_vulnerables_non_couvertes": [
+        "CH05",
+        "CH15",
+        "CH22",
+        "CH27",
+        "OZ09"
+      ],
+      "zones_couvertes": 36,
+      "zones_forte_vulnerabilite_couvertes": 11,
+      "zones_forte_vulnerabilite": 16,
+      "taux_couverture_forte_vulnerabilite": 0.7488,
+      "gain_demande_couverte": 75344.0,
+      "zones_non_couvertes": [
+        "CH01",
+        "CH05",
+        "CH11",
+        "CH15",
+        "CH18",
+        "CH22",
+        "CH27",
+        "OZ01",
+        "OZ09"
+      ],
+      "cout_par_1000_demandes_gagnees_mmad": 0.504
+    },
+    {
+      "scenario_id": "S3",
+      "nom": "Ressources renforcées",
+      "budget_mmad": 70.0,
+      "max_sites": 7,
+      "seuil_minutes": 20.0,
+      "sites_selectionnes": [
+        "C05",
+        "C06",
+        "C07",
+        "C09",
+        "C10",
+        "C12",
+        "C14"
+      ],
+      "cout_total_mmad": 66.0,
+      "demande_couverte": 757458.0,
+      "demande_non_couverte": 59743.0,
+      "taux_couverture_demande": 0.9269,
+      "population_couverte": 637960.0,
+      "population_non_couverte": 49330.0,
+      "taux_couverture_population": 0.9282,
+      "taux_demande_servie_capacitaire": null,
+      "communes_tres_vulnerables_non_couvertes": [
+        "CH05",
+        "CH27",
+        "OZ09"
+      ],
+      "zones_couvertes": 39,
+      "zones_forte_vulnerabilite_couvertes": 13,
+      "zones_forte_vulnerabilite": 16,
+      "taux_couverture_forte_vulnerabilite": 0.8754,
+      "gain_demande_couverte": 119759.0,
+      "zones_non_couvertes": [
+        "CH01",
+        "CH05",
+        "CH11",
+        "CH18",
+        "CH27",
+        "OZ09"
+      ],
+      "cout_par_1000_demandes_gagnees_mmad": 0.551
+    }
+  ],
+  "zones_jamais_couvertes": [
+    "CH01",
+    "CH05",
+    "CH11",
+    "CH18",
+    "CH27",
+    "OZ09"
+  ],
+  "details": [
+    {
+      "modele": "MCLP de base (sans capacités)",
+      "statut_solveur": "Optimal",
+      "temps_resolution_s": 0.022,
+      "parametres": {
+        "budget_mmad": 20.0,
+        "max_sites": 2,
+        "seuil_minutes": 20.0,
+        "inclure_existants": true,
+        "ponderation": "demande"
+      },
+      "sites_existants": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "sites_selectionnes": [
+        {
+          "site_id": "C07",
+          "site_name": "Mise à niveau CSR-2 de Iounane (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 10.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "CH17"
+          ]
+        },
+        {
+          "site_id": "C09",
+          "site_name": "Mise à niveau CSR-2 de Mansoura (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 10.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "CH20"
+          ]
+        }
+      ],
+      "nb_sites_selectionnes": 2,
+      "cout_total_mmad": 20.0,
+      "budget_restant_mmad": 0.0,
+      "indicateurs": {
+        "demande_totale": 817201.0,
+        "demande_couverte": 679134.0,
+        "demande_non_couverte": 138067.0,
+        "taux_couverture_demande": 0.831,
+        "population_totale": 687290.0,
+        "population_couverte": 575661.0,
+        "population_non_couverte": 111629.0,
+        "taux_couverture_population": 0.8376,
+        "zones_couvertes": 34,
+        "zones_non_couvertes": 11,
+        "zones_forte_vulnerabilite": 16,
+        "zones_forte_vulnerabilite_couvertes": 11,
+        "taux_couverture_forte_vulnerabilite": 0.7488
+      },
+      "situation_sans_nouveaux_sites": {
+        "demande_totale": 817201.0,
+        "demande_couverte": 637699.0,
+        "demande_non_couverte": 179502.0,
+        "taux_couverture_demande": 0.7803,
+        "population_totale": 687290.0,
+        "population_couverte": 542641.0,
+        "population_non_couverte": 144649.0,
+        "taux_couverture_population": 0.7895,
+        "zones_couvertes": 32,
+        "zones_non_couvertes": 13,
+        "zones_forte_vulnerabilite": 16,
+        "zones_forte_vulnerabilite_couvertes": 10,
+        "taux_couverture_forte_vulnerabilite": 0.6754
+      },
+      "gain_demande_couverte": 41435.0,
+      "zones": [
+        {
+          "zone_id": "CH01",
+          "zone_name": "Amtar",
+          "zone_type": "rural_montagne",
+          "population": 8568,
+          "demande_simulee": 10068,
+          "ivs_demo": 0.448,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 49.7
+        },
+        {
+          "zone_id": "CH02",
+          "zone_name": "Bab Berred",
+          "zone_type": "rural_montagne",
+          "population": 24743,
+          "demande_simulee": 27293,
+          "ivs_demo": 0.298,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E01"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH03",
+          "zone_name": "Bab Taza",
+          "zone_type": "rural_montagne",
+          "population": 29895,
+          "demande_simulee": 35903,
+          "ivs_demo": 0.502,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E02"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH04",
+          "zone_name": "Bni Ahmed Cherqia",
+          "zone_type": "rural_montagne",
+          "population": 10800,
+          "demande_simulee": 13157,
+          "ivs_demo": 0.538,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E03"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH05",
+          "zone_name": "Bni Ahmed Gharbia",
+          "zone_type": "rural_montagne",
+          "population": 10623,
+          "demande_simulee": 13258,
+          "ivs_demo": 0.6,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 22.4
+        },
+        {
+          "zone_id": "CH06",
+          "zone_name": "Bni Bouzra",
+          "zone_type": "rural_montagne",
+          "population": 15888,
+          "demande_simulee": 20118,
+          "ivs_demo": 0.638,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E13"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 13.7
+        },
+        {
+          "zone_id": "CH07",
+          "zone_name": "Bni Darkoul",
+          "zone_type": "rural_montagne",
+          "population": 13984,
+          "demande_simulee": 16821,
+          "ivs_demo": 0.506,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E04"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH08",
+          "zone_name": "Bni Faghloum",
+          "zone_type": "rural_montagne",
+          "population": 9260,
+          "demande_simulee": 11796,
+          "ivs_demo": 0.654,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E05"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH09",
+          "zone_name": "Bni Mansour",
+          "zone_type": "rural_montagne",
+          "population": 16660,
+          "demande_simulee": 22287,
+          "ivs_demo": 0.787,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E06"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH10",
+          "zone_name": "Bni Rzine",
+          "zone_type": "rural_montagne",
+          "population": 16539,
+          "demande_simulee": 19339,
+          "ivs_demo": 0.436,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E07"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH11",
+          "zone_name": "Bni Salah",
+          "zone_type": "rural_montagne",
+          "population": 10535,
+          "demande_simulee": 11843,
+          "ivs_demo": 0.342,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 30.7
+        },
+        {
+          "zone_id": "CH12",
+          "zone_name": "Bni Selmane",
+          "zone_type": "rural_montagne",
+          "population": 21413,
+          "demande_simulee": 27690,
+          "ivs_demo": 0.694,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E08"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH13",
+          "zone_name": "Bni Smih",
+          "zone_type": "rural_montagne",
+          "population": 13918,
+          "demande_simulee": 17036,
+          "ivs_demo": 0.55,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 35.6
+        },
+        {
+          "zone_id": "CH14",
+          "zone_name": "Chefchaouen",
+          "zone_type": "urbain",
+          "population": 46168,
+          "demande_simulee": 44410,
+          "ivs_demo": 0.004,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E09"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.5
+        },
+        {
+          "zone_id": "CH15",
+          "zone_name": "Derdara",
+          "zone_type": "rural_montagne",
+          "population": 11276,
+          "demande_simulee": 14906,
+          "ivs_demo": 0.754,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 29.5
+        },
+        {
+          "zone_id": "CH16",
+          "zone_name": "Fifi",
+          "zone_type": "rural_montagne",
+          "population": 6762,
+          "demande_simulee": 8468,
+          "ivs_demo": 0.609,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E10"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH17",
+          "zone_name": "Iounane",
+          "zone_type": "rural_montagne",
+          "population": 19494,
+          "demande_simulee": 23795,
+          "ivs_demo": 0.543,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "C07"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH18",
+          "zone_name": "Laghdir",
+          "zone_type": "rural_montagne",
+          "population": 6454,
+          "demande_simulee": 7924,
+          "ivs_demo": 0.558,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 40.1
+        },
+        {
+          "zone_id": "CH19",
+          "zone_name": "M'Tioua",
+          "zone_type": "rural_montagne",
+          "population": 10336,
+          "demande_simulee": 12547,
+          "ivs_demo": 0.529,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E11"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH20",
+          "zone_name": "Mansoura",
+          "zone_type": "rural_montagne",
+          "population": 13526,
+          "demande_simulee": 17640,
+          "ivs_demo": 0.717,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "C09"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH21",
+          "zone_name": "Ouaouzgane",
+          "zone_type": "rural_montagne",
+          "population": 12766,
+          "demande_simulee": 17574,
+          "ivs_demo": 0.868,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E12"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH22",
+          "zone_name": "Oued Malha",
+          "zone_type": "rural_montagne",
+          "population": 12075,
+          "demande_simulee": 15481,
+          "ivs_demo": 0.671,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 36.9
+        },
+        {
+          "zone_id": "CH23",
+          "zone_name": "Steha",
+          "zone_type": "rural_montagne",
+          "population": 11452,
+          "demande_simulee": 14094,
+          "ivs_demo": 0.564,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E13"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH24",
+          "zone_name": "Talambote",
+          "zone_type": "rural_montagne",
+          "population": 8007,
+          "demande_simulee": 10204,
+          "ivs_demo": 0.655,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E14"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH25",
+          "zone_name": "Tamorot",
+          "zone_type": "rural_montagne",
+          "population": 24258,
+          "demande_simulee": 29203,
+          "ivs_demo": 0.508,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E15"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH26",
+          "zone_name": "Tanaqoub",
+          "zone_type": "rural_montagne",
+          "population": 8097,
+          "demande_simulee": 9806,
+          "ivs_demo": 0.523,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E16"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH27",
+          "zone_name": "Tassift",
+          "zone_type": "rural_montagne",
+          "population": 6924,
+          "demande_simulee": 8751,
+          "ivs_demo": 0.633,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 22.0
+        },
+        {
+          "zone_id": "CH28",
+          "zone_name": "Tizgane",
+          "zone_type": "rural_montagne",
+          "population": 12292,
+          "demande_simulee": 14650,
+          "ivs_demo": 0.483,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E17"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "OZ01",
+          "zone_name": "Asjen",
+          "zone_type": "rural",
+          "population": 11479,
+          "demande_simulee": 14028,
+          "ivs_demo": 0.546,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 21.7
+        },
+        {
+          "zone_id": "OZ02",
+          "zone_name": "Aïn Beida",
+          "zone_type": "rural",
+          "population": 10368,
+          "demande_simulee": 12815,
+          "ivs_demo": 0.575,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E18"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 15.9
+        },
+        {
+          "zone_id": "OZ03",
+          "zone_name": "Bni Quolla",
+          "zone_type": "rural",
+          "population": 13551,
+          "demande_simulee": 16873,
+          "ivs_demo": 0.594,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 24.3
+        },
+        {
+          "zone_id": "OZ04",
+          "zone_name": "Brikcha",
+          "zone_type": "rural",
+          "population": 8777,
+          "demande_simulee": 11426,
+          "ivs_demo": 0.712,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E18"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ05",
+          "zone_name": "Kalaat Bouqorra",
+          "zone_type": "rural",
+          "population": 13999,
+          "demande_simulee": 17269,
+          "ivs_demo": 0.57,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E19"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ06",
+          "zone_name": "Lamjaara",
+          "zone_type": "rural",
+          "population": 19162,
+          "demande_simulee": 22222,
+          "ivs_demo": 0.416,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E20"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ07",
+          "zone_name": "Masmouda",
+          "zone_type": "rural",
+          "population": 14594,
+          "demande_simulee": 17401,
+          "ivs_demo": 0.484,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E21"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ08",
+          "zone_name": "Moqrissat",
+          "zone_type": "rural",
+          "population": 9413,
+          "demande_simulee": 11074,
+          "ivs_demo": 0.451,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E22"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ09",
+          "zone_name": "Mzefroune",
+          "zone_type": "rural",
+          "population": 6226,
+          "demande_simulee": 7899,
+          "ivs_demo": 0.643,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 22.0
+        },
+        {
+          "zone_id": "OZ10",
+          "zone_name": "Ouannana",
+          "zone_type": "rural",
+          "population": 12123,
+          "demande_simulee": 15118,
+          "ivs_demo": 0.598,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E26"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 19.9
+        },
+        {
+          "zone_id": "OZ11",
+          "zone_name": "Ouezzane",
+          "zone_type": "urbain",
+          "population": 57737,
+          "demande_simulee": 56120,
+          "ivs_demo": 0.025,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E23"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.5
+        },
+        {
+          "zone_id": "OZ12",
+          "zone_name": "Sidi Ahmed Cherif",
+          "zone_type": "rural",
+          "population": 7913,
+          "demande_simulee": 9769,
+          "ivs_demo": 0.572,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E20"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 19.5
+        },
+        {
+          "zone_id": "OZ13",
+          "zone_name": "Sidi Bousber",
+          "zone_type": "rural",
+          "population": 9671,
+          "demande_simulee": 11939,
+          "ivs_demo": 0.572,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E24"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ14",
+          "zone_name": "Sidi Redouane",
+          "zone_type": "rural",
+          "population": 17903,
+          "demande_simulee": 20556,
+          "ivs_demo": 0.392,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E25"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ15",
+          "zone_name": "Teroual",
+          "zone_type": "rural",
+          "population": 11673,
+          "demande_simulee": 15039,
+          "ivs_demo": 0.684,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E26"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ16",
+          "zone_name": "Zghira",
+          "zone_type": "rural",
+          "population": 13415,
+          "demande_simulee": 17528,
+          "ivs_demo": 0.722,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E27"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ17",
+          "zone_name": "Zoumi",
+          "zone_type": "rural",
+          "population": 36573,
+          "demande_simulee": 44063,
+          "ivs_demo": 0.51,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E28"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        }
+      ],
+      "controle_capacites": [
+        {
+          "site_id": "E01",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 27293.0,
+          "taux_utilisation": 0.78,
+          "surcharge": false
+        },
+        {
+          "site_id": "E02",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 35903.0,
+          "taux_utilisation": 1.026,
+          "surcharge": true
+        },
+        {
+          "site_id": "E03",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 13157.0,
+          "taux_utilisation": 0.376,
+          "surcharge": false
+        },
+        {
+          "site_id": "E04",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 16821.0,
+          "taux_utilisation": 0.481,
+          "surcharge": false
+        },
+        {
+          "site_id": "E05",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 11796.0,
+          "taux_utilisation": 0.337,
+          "surcharge": false
+        },
+        {
+          "site_id": "E06",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 22287.0,
+          "taux_utilisation": 0.637,
+          "surcharge": false
+        },
+        {
+          "site_id": "E07",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 19339.0,
+          "taux_utilisation": 0.553,
+          "surcharge": false
+        },
+        {
+          "site_id": "E08",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 27690.0,
+          "taux_utilisation": 0.791,
+          "surcharge": false
+        },
+        {
+          "site_id": "E09",
+          "capacite_annuelle": 200000.0,
+          "charge_affectee": 44410.0,
+          "taux_utilisation": 0.222,
+          "surcharge": false
+        },
+        {
+          "site_id": "E10",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 8468.0,
+          "taux_utilisation": 0.242,
+          "surcharge": false
+        },
+        {
+          "site_id": "C07",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 23795.0,
+          "taux_utilisation": 0.68,
+          "surcharge": false
+        },
+        {
+          "site_id": "E11",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 12547.0,
+          "taux_utilisation": 0.358,
+          "surcharge": false
+        },
+        {
+          "site_id": "C09",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17640.0,
+          "taux_utilisation": 0.504,
+          "surcharge": false
+        },
+        {
+          "site_id": "E12",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17574.0,
+          "taux_utilisation": 0.502,
+          "surcharge": false
+        },
+        {
+          "site_id": "E13",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 34212.0,
+          "taux_utilisation": 0.977,
+          "surcharge": false
+        },
+        {
+          "site_id": "E14",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 10204.0,
+          "taux_utilisation": 0.292,
+          "surcharge": false
+        },
+        {
+          "site_id": "E15",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 29203.0,
+          "taux_utilisation": 0.834,
+          "surcharge": false
+        },
+        {
+          "site_id": "E16",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 9806.0,
+          "taux_utilisation": 0.28,
+          "surcharge": false
+        },
+        {
+          "site_id": "E17",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 14650.0,
+          "taux_utilisation": 0.419,
+          "surcharge": false
+        },
+        {
+          "site_id": "E18",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 24241.0,
+          "taux_utilisation": 0.693,
+          "surcharge": false
+        },
+        {
+          "site_id": "E19",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17269.0,
+          "taux_utilisation": 0.493,
+          "surcharge": false
+        },
+        {
+          "site_id": "E20",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 31991.0,
+          "taux_utilisation": 0.914,
+          "surcharge": false
+        },
+        {
+          "site_id": "E21",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17401.0,
+          "taux_utilisation": 0.497,
+          "surcharge": false
+        },
+        {
+          "site_id": "E22",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 11074.0,
+          "taux_utilisation": 0.316,
+          "surcharge": false
+        },
+        {
+          "site_id": "E23",
+          "capacite_annuelle": 260000.0,
+          "charge_affectee": 56120.0,
+          "taux_utilisation": 0.216,
+          "surcharge": false
+        },
+        {
+          "site_id": "E24",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 11939.0,
+          "taux_utilisation": 0.341,
+          "surcharge": false
+        },
+        {
+          "site_id": "E25",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 20556.0,
+          "taux_utilisation": 0.587,
+          "surcharge": false
+        },
+        {
+          "site_id": "E26",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 30157.0,
+          "taux_utilisation": 0.862,
+          "surcharge": false
+        },
+        {
+          "site_id": "E27",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17528.0,
+          "taux_utilisation": 0.501,
+          "surcharge": false
+        },
+        {
+          "site_id": "E28",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 44063.0,
+          "taux_utilisation": 1.259,
+          "surcharge": true
+        }
+      ],
+      "avertissement": "Résultat SIMULÉ (données réelles + hypothèses sur temps, coûts et capacités). Ce n'est pas une observation de terrain."
+    },
+    {
+      "modele": "MCLP de base (sans capacités)",
+      "statut_solveur": "Optimal",
+      "temps_resolution_s": 0.022,
+      "parametres": {
+        "budget_mmad": 40.0,
+        "max_sites": 4,
+        "seuil_minutes": 20.0,
+        "inclure_existants": true,
+        "ponderation": "demande"
+      },
+      "sites_existants": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "sites_selectionnes": [
+        {
+          "site_id": "C05",
+          "site_name": "Mise à niveau CSR-2 de Bni Smih (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 10.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "CH13"
+          ]
+        },
+        {
+          "site_id": "C07",
+          "site_name": "Mise à niveau CSR-2 de Iounane (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 10.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "CH17"
+          ]
+        },
+        {
+          "site_id": "C09",
+          "site_name": "Mise à niveau CSR-2 de Mansoura (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 10.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "CH20"
+          ]
+        },
+        {
+          "site_id": "C14",
+          "site_name": "Mise à niveau CSR-2 de Bni Quolla (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 8.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "OZ03"
+          ]
+        }
+      ],
+      "nb_sites_selectionnes": 4,
+      "cout_total_mmad": 38.0,
+      "budget_restant_mmad": 2.0,
+      "indicateurs": {
+        "demande_totale": 817201.0,
+        "demande_couverte": 713043.0,
+        "demande_non_couverte": 104158.0,
+        "taux_couverture_demande": 0.8725,
+        "population_totale": 687290.0,
+        "population_couverte": 603130.0,
+        "population_non_couverte": 84160.0,
+        "taux_couverture_population": 0.8775,
+        "zones_couvertes": 36,
+        "zones_non_couvertes": 9,
+        "zones_forte_vulnerabilite": 16,
+        "zones_forte_vulnerabilite_couvertes": 11,
+        "taux_couverture_forte_vulnerabilite": 0.7488
+      },
+      "situation_sans_nouveaux_sites": {
+        "demande_totale": 817201.0,
+        "demande_couverte": 637699.0,
+        "demande_non_couverte": 179502.0,
+        "taux_couverture_demande": 0.7803,
+        "population_totale": 687290.0,
+        "population_couverte": 542641.0,
+        "population_non_couverte": 144649.0,
+        "taux_couverture_population": 0.7895,
+        "zones_couvertes": 32,
+        "zones_non_couvertes": 13,
+        "zones_forte_vulnerabilite": 16,
+        "zones_forte_vulnerabilite_couvertes": 10,
+        "taux_couverture_forte_vulnerabilite": 0.6754
+      },
+      "gain_demande_couverte": 75344.0,
+      "zones": [
+        {
+          "zone_id": "CH01",
+          "zone_name": "Amtar",
+          "zone_type": "rural_montagne",
+          "population": 8568,
+          "demande_simulee": 10068,
+          "ivs_demo": 0.448,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 49.7
+        },
+        {
+          "zone_id": "CH02",
+          "zone_name": "Bab Berred",
+          "zone_type": "rural_montagne",
+          "population": 24743,
+          "demande_simulee": 27293,
+          "ivs_demo": 0.298,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E01"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH03",
+          "zone_name": "Bab Taza",
+          "zone_type": "rural_montagne",
+          "population": 29895,
+          "demande_simulee": 35903,
+          "ivs_demo": 0.502,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E02"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH04",
+          "zone_name": "Bni Ahmed Cherqia",
+          "zone_type": "rural_montagne",
+          "population": 10800,
+          "demande_simulee": 13157,
+          "ivs_demo": 0.538,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E03"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH05",
+          "zone_name": "Bni Ahmed Gharbia",
+          "zone_type": "rural_montagne",
+          "population": 10623,
+          "demande_simulee": 13258,
+          "ivs_demo": 0.6,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 22.4
+        },
+        {
+          "zone_id": "CH06",
+          "zone_name": "Bni Bouzra",
+          "zone_type": "rural_montagne",
+          "population": 15888,
+          "demande_simulee": 20118,
+          "ivs_demo": 0.638,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E13"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 13.7
+        },
+        {
+          "zone_id": "CH07",
+          "zone_name": "Bni Darkoul",
+          "zone_type": "rural_montagne",
+          "population": 13984,
+          "demande_simulee": 16821,
+          "ivs_demo": 0.506,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E04"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH08",
+          "zone_name": "Bni Faghloum",
+          "zone_type": "rural_montagne",
+          "population": 9260,
+          "demande_simulee": 11796,
+          "ivs_demo": 0.654,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E05"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH09",
+          "zone_name": "Bni Mansour",
+          "zone_type": "rural_montagne",
+          "population": 16660,
+          "demande_simulee": 22287,
+          "ivs_demo": 0.787,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E06"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH10",
+          "zone_name": "Bni Rzine",
+          "zone_type": "rural_montagne",
+          "population": 16539,
+          "demande_simulee": 19339,
+          "ivs_demo": 0.436,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E07"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH11",
+          "zone_name": "Bni Salah",
+          "zone_type": "rural_montagne",
+          "population": 10535,
+          "demande_simulee": 11843,
+          "ivs_demo": 0.342,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 30.7
+        },
+        {
+          "zone_id": "CH12",
+          "zone_name": "Bni Selmane",
+          "zone_type": "rural_montagne",
+          "population": 21413,
+          "demande_simulee": 27690,
+          "ivs_demo": 0.694,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E08"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH13",
+          "zone_name": "Bni Smih",
+          "zone_type": "rural_montagne",
+          "population": 13918,
+          "demande_simulee": 17036,
+          "ivs_demo": 0.55,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "C05"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH14",
+          "zone_name": "Chefchaouen",
+          "zone_type": "urbain",
+          "population": 46168,
+          "demande_simulee": 44410,
+          "ivs_demo": 0.004,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E09"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.5
+        },
+        {
+          "zone_id": "CH15",
+          "zone_name": "Derdara",
+          "zone_type": "rural_montagne",
+          "population": 11276,
+          "demande_simulee": 14906,
+          "ivs_demo": 0.754,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 29.5
+        },
+        {
+          "zone_id": "CH16",
+          "zone_name": "Fifi",
+          "zone_type": "rural_montagne",
+          "population": 6762,
+          "demande_simulee": 8468,
+          "ivs_demo": 0.609,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E10"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH17",
+          "zone_name": "Iounane",
+          "zone_type": "rural_montagne",
+          "population": 19494,
+          "demande_simulee": 23795,
+          "ivs_demo": 0.543,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "C07"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH18",
+          "zone_name": "Laghdir",
+          "zone_type": "rural_montagne",
+          "population": 6454,
+          "demande_simulee": 7924,
+          "ivs_demo": 0.558,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 40.1
+        },
+        {
+          "zone_id": "CH19",
+          "zone_name": "M'Tioua",
+          "zone_type": "rural_montagne",
+          "population": 10336,
+          "demande_simulee": 12547,
+          "ivs_demo": 0.529,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E11"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH20",
+          "zone_name": "Mansoura",
+          "zone_type": "rural_montagne",
+          "population": 13526,
+          "demande_simulee": 17640,
+          "ivs_demo": 0.717,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "C09"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH21",
+          "zone_name": "Ouaouzgane",
+          "zone_type": "rural_montagne",
+          "population": 12766,
+          "demande_simulee": 17574,
+          "ivs_demo": 0.868,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E12"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH22",
+          "zone_name": "Oued Malha",
+          "zone_type": "rural_montagne",
+          "population": 12075,
+          "demande_simulee": 15481,
+          "ivs_demo": 0.671,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 36.9
+        },
+        {
+          "zone_id": "CH23",
+          "zone_name": "Steha",
+          "zone_type": "rural_montagne",
+          "population": 11452,
+          "demande_simulee": 14094,
+          "ivs_demo": 0.564,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E13"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH24",
+          "zone_name": "Talambote",
+          "zone_type": "rural_montagne",
+          "population": 8007,
+          "demande_simulee": 10204,
+          "ivs_demo": 0.655,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E14"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH25",
+          "zone_name": "Tamorot",
+          "zone_type": "rural_montagne",
+          "population": 24258,
+          "demande_simulee": 29203,
+          "ivs_demo": 0.508,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E15"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH26",
+          "zone_name": "Tanaqoub",
+          "zone_type": "rural_montagne",
+          "population": 8097,
+          "demande_simulee": 9806,
+          "ivs_demo": 0.523,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E16"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH27",
+          "zone_name": "Tassift",
+          "zone_type": "rural_montagne",
+          "population": 6924,
+          "demande_simulee": 8751,
+          "ivs_demo": 0.633,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 22.0
+        },
+        {
+          "zone_id": "CH28",
+          "zone_name": "Tizgane",
+          "zone_type": "rural_montagne",
+          "population": 12292,
+          "demande_simulee": 14650,
+          "ivs_demo": 0.483,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E17"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "OZ01",
+          "zone_name": "Asjen",
+          "zone_type": "rural",
+          "population": 11479,
+          "demande_simulee": 14028,
+          "ivs_demo": 0.546,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 21.7
+        },
+        {
+          "zone_id": "OZ02",
+          "zone_name": "Aïn Beida",
+          "zone_type": "rural",
+          "population": 10368,
+          "demande_simulee": 12815,
+          "ivs_demo": 0.575,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E18"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 15.9
+        },
+        {
+          "zone_id": "OZ03",
+          "zone_name": "Bni Quolla",
+          "zone_type": "rural",
+          "population": 13551,
+          "demande_simulee": 16873,
+          "ivs_demo": 0.594,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "C14"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ04",
+          "zone_name": "Brikcha",
+          "zone_type": "rural",
+          "population": 8777,
+          "demande_simulee": 11426,
+          "ivs_demo": 0.712,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E18"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ05",
+          "zone_name": "Kalaat Bouqorra",
+          "zone_type": "rural",
+          "population": 13999,
+          "demande_simulee": 17269,
+          "ivs_demo": 0.57,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E19"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ06",
+          "zone_name": "Lamjaara",
+          "zone_type": "rural",
+          "population": 19162,
+          "demande_simulee": 22222,
+          "ivs_demo": 0.416,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E20"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ07",
+          "zone_name": "Masmouda",
+          "zone_type": "rural",
+          "population": 14594,
+          "demande_simulee": 17401,
+          "ivs_demo": 0.484,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E21"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ08",
+          "zone_name": "Moqrissat",
+          "zone_type": "rural",
+          "population": 9413,
+          "demande_simulee": 11074,
+          "ivs_demo": 0.451,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E22"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ09",
+          "zone_name": "Mzefroune",
+          "zone_type": "rural",
+          "population": 6226,
+          "demande_simulee": 7899,
+          "ivs_demo": 0.643,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 22.0
+        },
+        {
+          "zone_id": "OZ10",
+          "zone_name": "Ouannana",
+          "zone_type": "rural",
+          "population": 12123,
+          "demande_simulee": 15118,
+          "ivs_demo": 0.598,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E26"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 19.9
+        },
+        {
+          "zone_id": "OZ11",
+          "zone_name": "Ouezzane",
+          "zone_type": "urbain",
+          "population": 57737,
+          "demande_simulee": 56120,
+          "ivs_demo": 0.025,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E23"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.5
+        },
+        {
+          "zone_id": "OZ12",
+          "zone_name": "Sidi Ahmed Cherif",
+          "zone_type": "rural",
+          "population": 7913,
+          "demande_simulee": 9769,
+          "ivs_demo": 0.572,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E20"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 19.5
+        },
+        {
+          "zone_id": "OZ13",
+          "zone_name": "Sidi Bousber",
+          "zone_type": "rural",
+          "population": 9671,
+          "demande_simulee": 11939,
+          "ivs_demo": 0.572,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E24"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ14",
+          "zone_name": "Sidi Redouane",
+          "zone_type": "rural",
+          "population": 17903,
+          "demande_simulee": 20556,
+          "ivs_demo": 0.392,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E25"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ15",
+          "zone_name": "Teroual",
+          "zone_type": "rural",
+          "population": 11673,
+          "demande_simulee": 15039,
+          "ivs_demo": 0.684,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E26"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ16",
+          "zone_name": "Zghira",
+          "zone_type": "rural",
+          "population": 13415,
+          "demande_simulee": 17528,
+          "ivs_demo": 0.722,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E27"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ17",
+          "zone_name": "Zoumi",
+          "zone_type": "rural",
+          "population": 36573,
+          "demande_simulee": 44063,
+          "ivs_demo": 0.51,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E28"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        }
+      ],
+      "controle_capacites": [
+        {
+          "site_id": "E01",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 27293.0,
+          "taux_utilisation": 0.78,
+          "surcharge": false
+        },
+        {
+          "site_id": "E02",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 35903.0,
+          "taux_utilisation": 1.026,
+          "surcharge": true
+        },
+        {
+          "site_id": "E03",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 13157.0,
+          "taux_utilisation": 0.376,
+          "surcharge": false
+        },
+        {
+          "site_id": "E04",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 16821.0,
+          "taux_utilisation": 0.481,
+          "surcharge": false
+        },
+        {
+          "site_id": "E05",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 11796.0,
+          "taux_utilisation": 0.337,
+          "surcharge": false
+        },
+        {
+          "site_id": "E06",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 22287.0,
+          "taux_utilisation": 0.637,
+          "surcharge": false
+        },
+        {
+          "site_id": "E07",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 19339.0,
+          "taux_utilisation": 0.553,
+          "surcharge": false
+        },
+        {
+          "site_id": "E08",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 27690.0,
+          "taux_utilisation": 0.791,
+          "surcharge": false
+        },
+        {
+          "site_id": "C05",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17036.0,
+          "taux_utilisation": 0.487,
+          "surcharge": false
+        },
+        {
+          "site_id": "E09",
+          "capacite_annuelle": 200000.0,
+          "charge_affectee": 44410.0,
+          "taux_utilisation": 0.222,
+          "surcharge": false
+        },
+        {
+          "site_id": "E10",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 8468.0,
+          "taux_utilisation": 0.242,
+          "surcharge": false
+        },
+        {
+          "site_id": "C07",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 23795.0,
+          "taux_utilisation": 0.68,
+          "surcharge": false
+        },
+        {
+          "site_id": "E11",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 12547.0,
+          "taux_utilisation": 0.358,
+          "surcharge": false
+        },
+        {
+          "site_id": "C09",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17640.0,
+          "taux_utilisation": 0.504,
+          "surcharge": false
+        },
+        {
+          "site_id": "E12",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17574.0,
+          "taux_utilisation": 0.502,
+          "surcharge": false
+        },
+        {
+          "site_id": "E13",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 34212.0,
+          "taux_utilisation": 0.977,
+          "surcharge": false
+        },
+        {
+          "site_id": "E14",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 10204.0,
+          "taux_utilisation": 0.292,
+          "surcharge": false
+        },
+        {
+          "site_id": "E15",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 29203.0,
+          "taux_utilisation": 0.834,
+          "surcharge": false
+        },
+        {
+          "site_id": "E16",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 9806.0,
+          "taux_utilisation": 0.28,
+          "surcharge": false
+        },
+        {
+          "site_id": "E17",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 14650.0,
+          "taux_utilisation": 0.419,
+          "surcharge": false
+        },
+        {
+          "site_id": "C14",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 16873.0,
+          "taux_utilisation": 0.482,
+          "surcharge": false
+        },
+        {
+          "site_id": "E18",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 24241.0,
+          "taux_utilisation": 0.693,
+          "surcharge": false
+        },
+        {
+          "site_id": "E19",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17269.0,
+          "taux_utilisation": 0.493,
+          "surcharge": false
+        },
+        {
+          "site_id": "E20",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 31991.0,
+          "taux_utilisation": 0.914,
+          "surcharge": false
+        },
+        {
+          "site_id": "E21",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17401.0,
+          "taux_utilisation": 0.497,
+          "surcharge": false
+        },
+        {
+          "site_id": "E22",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 11074.0,
+          "taux_utilisation": 0.316,
+          "surcharge": false
+        },
+        {
+          "site_id": "E23",
+          "capacite_annuelle": 260000.0,
+          "charge_affectee": 56120.0,
+          "taux_utilisation": 0.216,
+          "surcharge": false
+        },
+        {
+          "site_id": "E24",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 11939.0,
+          "taux_utilisation": 0.341,
+          "surcharge": false
+        },
+        {
+          "site_id": "E25",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 20556.0,
+          "taux_utilisation": 0.587,
+          "surcharge": false
+        },
+        {
+          "site_id": "E26",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 30157.0,
+          "taux_utilisation": 0.862,
+          "surcharge": false
+        },
+        {
+          "site_id": "E27",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17528.0,
+          "taux_utilisation": 0.501,
+          "surcharge": false
+        },
+        {
+          "site_id": "E28",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 44063.0,
+          "taux_utilisation": 1.259,
+          "surcharge": true
+        }
+      ],
+      "avertissement": "Résultat SIMULÉ (données réelles + hypothèses sur temps, coûts et capacités). Ce n'est pas une observation de terrain."
+    },
+    {
+      "modele": "MCLP de base (sans capacités)",
+      "statut_solveur": "Optimal",
+      "temps_resolution_s": 0.022,
+      "parametres": {
+        "budget_mmad": 70.0,
+        "max_sites": 7,
+        "seuil_minutes": 20.0,
+        "inclure_existants": true,
+        "ponderation": "demande"
+      },
+      "sites_existants": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "sites_selectionnes": [
+        {
+          "site_id": "C05",
+          "site_name": "Mise à niveau CSR-2 de Bni Smih (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 10.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "CH13"
+          ]
+        },
+        {
+          "site_id": "C06",
+          "site_name": "Mise à niveau CSR-2 de Derdara (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 10.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "CH14",
+            "CH15"
+          ]
+        },
+        {
+          "site_id": "C07",
+          "site_name": "Mise à niveau CSR-2 de Iounane (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 10.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "CH17"
+          ]
+        },
+        {
+          "site_id": "C09",
+          "site_name": "Mise à niveau CSR-2 de Mansoura (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 10.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "CH20"
+          ]
+        },
+        {
+          "site_id": "C10",
+          "site_name": "Mise à niveau CSR-2 de Malha (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 10.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "CH22"
+          ]
+        },
+        {
+          "site_id": "C12",
+          "site_name": "Mise à niveau CSR-2 de Asjen (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 8.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "OZ01",
+            "OZ11"
+          ]
+        },
+        {
+          "site_id": "C14",
+          "site_name": "Mise à niveau CSR-2 de Bni Quolla (hypothèse)",
+          "type_site": "mise_a_niveau_csr2",
+          "cout_installation_mmad": 8.0,
+          "capacite_annuelle": 35000,
+          "zones_a_portee": [
+            "OZ03"
+          ]
+        }
+      ],
+      "nb_sites_selectionnes": 7,
+      "cout_total_mmad": 66.0,
+      "budget_restant_mmad": 4.0,
+      "indicateurs": {
+        "demande_totale": 817201.0,
+        "demande_couverte": 757458.0,
+        "demande_non_couverte": 59743.0,
+        "taux_couverture_demande": 0.9269,
+        "population_totale": 687290.0,
+        "population_couverte": 637960.0,
+        "population_non_couverte": 49330.0,
+        "taux_couverture_population": 0.9282,
+        "zones_couvertes": 39,
+        "zones_non_couvertes": 6,
+        "zones_forte_vulnerabilite": 16,
+        "zones_forte_vulnerabilite_couvertes": 13,
+        "taux_couverture_forte_vulnerabilite": 0.8754
+      },
+      "situation_sans_nouveaux_sites": {
+        "demande_totale": 817201.0,
+        "demande_couverte": 637699.0,
+        "demande_non_couverte": 179502.0,
+        "taux_couverture_demande": 0.7803,
+        "population_totale": 687290.0,
+        "population_couverte": 542641.0,
+        "population_non_couverte": 144649.0,
+        "taux_couverture_population": 0.7895,
+        "zones_couvertes": 32,
+        "zones_non_couvertes": 13,
+        "zones_forte_vulnerabilite": 16,
+        "zones_forte_vulnerabilite_couvertes": 10,
+        "taux_couverture_forte_vulnerabilite": 0.6754
+      },
+      "gain_demande_couverte": 119759.0,
+      "zones": [
+        {
+          "zone_id": "CH01",
+          "zone_name": "Amtar",
+          "zone_type": "rural_montagne",
+          "population": 8568,
+          "demande_simulee": 10068,
+          "ivs_demo": 0.448,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 49.7
+        },
+        {
+          "zone_id": "CH02",
+          "zone_name": "Bab Berred",
+          "zone_type": "rural_montagne",
+          "population": 24743,
+          "demande_simulee": 27293,
+          "ivs_demo": 0.298,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E01"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH03",
+          "zone_name": "Bab Taza",
+          "zone_type": "rural_montagne",
+          "population": 29895,
+          "demande_simulee": 35903,
+          "ivs_demo": 0.502,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E02"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH04",
+          "zone_name": "Bni Ahmed Cherqia",
+          "zone_type": "rural_montagne",
+          "population": 10800,
+          "demande_simulee": 13157,
+          "ivs_demo": 0.538,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E03"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH05",
+          "zone_name": "Bni Ahmed Gharbia",
+          "zone_type": "rural_montagne",
+          "population": 10623,
+          "demande_simulee": 13258,
+          "ivs_demo": 0.6,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 22.4
+        },
+        {
+          "zone_id": "CH06",
+          "zone_name": "Bni Bouzra",
+          "zone_type": "rural_montagne",
+          "population": 15888,
+          "demande_simulee": 20118,
+          "ivs_demo": 0.638,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E13"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 13.7
+        },
+        {
+          "zone_id": "CH07",
+          "zone_name": "Bni Darkoul",
+          "zone_type": "rural_montagne",
+          "population": 13984,
+          "demande_simulee": 16821,
+          "ivs_demo": 0.506,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E04"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH08",
+          "zone_name": "Bni Faghloum",
+          "zone_type": "rural_montagne",
+          "population": 9260,
+          "demande_simulee": 11796,
+          "ivs_demo": 0.654,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E05"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH09",
+          "zone_name": "Bni Mansour",
+          "zone_type": "rural_montagne",
+          "population": 16660,
+          "demande_simulee": 22287,
+          "ivs_demo": 0.787,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E06"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH10",
+          "zone_name": "Bni Rzine",
+          "zone_type": "rural_montagne",
+          "population": 16539,
+          "demande_simulee": 19339,
+          "ivs_demo": 0.436,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E07"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH11",
+          "zone_name": "Bni Salah",
+          "zone_type": "rural_montagne",
+          "population": 10535,
+          "demande_simulee": 11843,
+          "ivs_demo": 0.342,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 30.7
+        },
+        {
+          "zone_id": "CH12",
+          "zone_name": "Bni Selmane",
+          "zone_type": "rural_montagne",
+          "population": 21413,
+          "demande_simulee": 27690,
+          "ivs_demo": 0.694,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E08"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH13",
+          "zone_name": "Bni Smih",
+          "zone_type": "rural_montagne",
+          "population": 13918,
+          "demande_simulee": 17036,
+          "ivs_demo": 0.55,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "C05"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH14",
+          "zone_name": "Chefchaouen",
+          "zone_type": "urbain",
+          "population": 46168,
+          "demande_simulee": 44410,
+          "ivs_demo": 0.004,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E09",
+            "C06"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.5
+        },
+        {
+          "zone_id": "CH15",
+          "zone_name": "Derdara",
+          "zone_type": "rural_montagne",
+          "population": 11276,
+          "demande_simulee": 14906,
+          "ivs_demo": 0.754,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "C06"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH16",
+          "zone_name": "Fifi",
+          "zone_type": "rural_montagne",
+          "population": 6762,
+          "demande_simulee": 8468,
+          "ivs_demo": 0.609,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E10"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH17",
+          "zone_name": "Iounane",
+          "zone_type": "rural_montagne",
+          "population": 19494,
+          "demande_simulee": 23795,
+          "ivs_demo": 0.543,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "C07"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH18",
+          "zone_name": "Laghdir",
+          "zone_type": "rural_montagne",
+          "population": 6454,
+          "demande_simulee": 7924,
+          "ivs_demo": 0.558,
+          "forte_vulnerabilite": false,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 40.1
+        },
+        {
+          "zone_id": "CH19",
+          "zone_name": "M'Tioua",
+          "zone_type": "rural_montagne",
+          "population": 10336,
+          "demande_simulee": 12547,
+          "ivs_demo": 0.529,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E11"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH20",
+          "zone_name": "Mansoura",
+          "zone_type": "rural_montagne",
+          "population": 13526,
+          "demande_simulee": 17640,
+          "ivs_demo": 0.717,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "C09"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH21",
+          "zone_name": "Ouaouzgane",
+          "zone_type": "rural_montagne",
+          "population": 12766,
+          "demande_simulee": 17574,
+          "ivs_demo": 0.868,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E12"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH22",
+          "zone_name": "Oued Malha",
+          "zone_type": "rural_montagne",
+          "population": 12075,
+          "demande_simulee": 15481,
+          "ivs_demo": 0.671,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "C10"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH23",
+          "zone_name": "Steha",
+          "zone_type": "rural_montagne",
+          "population": 11452,
+          "demande_simulee": 14094,
+          "ivs_demo": 0.564,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E13"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH24",
+          "zone_name": "Talambote",
+          "zone_type": "rural_montagne",
+          "population": 8007,
+          "demande_simulee": 10204,
+          "ivs_demo": 0.655,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E14"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH25",
+          "zone_name": "Tamorot",
+          "zone_type": "rural_montagne",
+          "population": 24258,
+          "demande_simulee": 29203,
+          "ivs_demo": 0.508,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E15"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH26",
+          "zone_name": "Tanaqoub",
+          "zone_type": "rural_montagne",
+          "population": 8097,
+          "demande_simulee": 9806,
+          "ivs_demo": 0.523,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E16"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "CH27",
+          "zone_name": "Tassift",
+          "zone_type": "rural_montagne",
+          "population": 6924,
+          "demande_simulee": 8751,
+          "ivs_demo": 0.633,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 22.0
+        },
+        {
+          "zone_id": "CH28",
+          "zone_name": "Tizgane",
+          "zone_type": "rural_montagne",
+          "population": 12292,
+          "demande_simulee": 14650,
+          "ivs_demo": 0.483,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E17"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 7.1
+        },
+        {
+          "zone_id": "OZ01",
+          "zone_name": "Asjen",
+          "zone_type": "rural",
+          "population": 11479,
+          "demande_simulee": 14028,
+          "ivs_demo": 0.546,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "C12"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ02",
+          "zone_name": "Aïn Beida",
+          "zone_type": "rural",
+          "population": 10368,
+          "demande_simulee": 12815,
+          "ivs_demo": 0.575,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E18"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 15.9
+        },
+        {
+          "zone_id": "OZ03",
+          "zone_name": "Bni Quolla",
+          "zone_type": "rural",
+          "population": 13551,
+          "demande_simulee": 16873,
+          "ivs_demo": 0.594,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "C14"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ04",
+          "zone_name": "Brikcha",
+          "zone_type": "rural",
+          "population": 8777,
+          "demande_simulee": 11426,
+          "ivs_demo": 0.712,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E18"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ05",
+          "zone_name": "Kalaat Bouqorra",
+          "zone_type": "rural",
+          "population": 13999,
+          "demande_simulee": 17269,
+          "ivs_demo": 0.57,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E19"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ06",
+          "zone_name": "Lamjaara",
+          "zone_type": "rural",
+          "population": 19162,
+          "demande_simulee": 22222,
+          "ivs_demo": 0.416,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E20"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ07",
+          "zone_name": "Masmouda",
+          "zone_type": "rural",
+          "population": 14594,
+          "demande_simulee": 17401,
+          "ivs_demo": 0.484,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E21"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ08",
+          "zone_name": "Moqrissat",
+          "zone_type": "rural",
+          "population": 9413,
+          "demande_simulee": 11074,
+          "ivs_demo": 0.451,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E22"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ09",
+          "zone_name": "Mzefroune",
+          "zone_type": "rural",
+          "population": 6226,
+          "demande_simulee": 7899,
+          "ivs_demo": 0.643,
+          "forte_vulnerabilite": true,
+          "couverte": false,
+          "sites_couvrants": [],
+          "temps_site_ouvert_le_plus_proche_min": 20.8
+        },
+        {
+          "zone_id": "OZ10",
+          "zone_name": "Ouannana",
+          "zone_type": "rural",
+          "population": 12123,
+          "demande_simulee": 15118,
+          "ivs_demo": 0.598,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E26"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 19.9
+        },
+        {
+          "zone_id": "OZ11",
+          "zone_name": "Ouezzane",
+          "zone_type": "urbain",
+          "population": 57737,
+          "demande_simulee": 56120,
+          "ivs_demo": 0.025,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E23",
+            "C12"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.5
+        },
+        {
+          "zone_id": "OZ12",
+          "zone_name": "Sidi Ahmed Cherif",
+          "zone_type": "rural",
+          "population": 7913,
+          "demande_simulee": 9769,
+          "ivs_demo": 0.572,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E20"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 19.5
+        },
+        {
+          "zone_id": "OZ13",
+          "zone_name": "Sidi Bousber",
+          "zone_type": "rural",
+          "population": 9671,
+          "demande_simulee": 11939,
+          "ivs_demo": 0.572,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E24"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ14",
+          "zone_name": "Sidi Redouane",
+          "zone_type": "rural",
+          "population": 17903,
+          "demande_simulee": 20556,
+          "ivs_demo": 0.392,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E25"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ15",
+          "zone_name": "Teroual",
+          "zone_type": "rural",
+          "population": 11673,
+          "demande_simulee": 15039,
+          "ivs_demo": 0.684,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E26"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ16",
+          "zone_name": "Zghira",
+          "zone_type": "rural",
+          "population": 13415,
+          "demande_simulee": 17528,
+          "ivs_demo": 0.722,
+          "forte_vulnerabilite": true,
+          "couverte": true,
+          "sites_couvrants": [
+            "E27"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        },
+        {
+          "zone_id": "OZ17",
+          "zone_name": "Zoumi",
+          "zone_type": "rural",
+          "population": 36573,
+          "demande_simulee": 44063,
+          "ivs_demo": 0.51,
+          "forte_vulnerabilite": false,
+          "couverte": true,
+          "sites_couvrants": [
+            "E28"
+          ],
+          "temps_site_ouvert_le_plus_proche_min": 6.7
+        }
+      ],
+      "controle_capacites": [
+        {
+          "site_id": "E01",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 27293.0,
+          "taux_utilisation": 0.78,
+          "surcharge": false
+        },
+        {
+          "site_id": "E02",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 35903.0,
+          "taux_utilisation": 1.026,
+          "surcharge": true
+        },
+        {
+          "site_id": "E03",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 13157.0,
+          "taux_utilisation": 0.376,
+          "surcharge": false
+        },
+        {
+          "site_id": "E04",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 16821.0,
+          "taux_utilisation": 0.481,
+          "surcharge": false
+        },
+        {
+          "site_id": "E05",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 11796.0,
+          "taux_utilisation": 0.337,
+          "surcharge": false
+        },
+        {
+          "site_id": "E06",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 22287.0,
+          "taux_utilisation": 0.637,
+          "surcharge": false
+        },
+        {
+          "site_id": "E07",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 19339.0,
+          "taux_utilisation": 0.553,
+          "surcharge": false
+        },
+        {
+          "site_id": "E08",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 27690.0,
+          "taux_utilisation": 0.791,
+          "surcharge": false
+        },
+        {
+          "site_id": "C05",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17036.0,
+          "taux_utilisation": 0.487,
+          "surcharge": false
+        },
+        {
+          "site_id": "E09",
+          "capacite_annuelle": 200000.0,
+          "charge_affectee": 44410.0,
+          "taux_utilisation": 0.222,
+          "surcharge": false
+        },
+        {
+          "site_id": "C06",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 14906.0,
+          "taux_utilisation": 0.426,
+          "surcharge": false
+        },
+        {
+          "site_id": "E10",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 8468.0,
+          "taux_utilisation": 0.242,
+          "surcharge": false
+        },
+        {
+          "site_id": "C07",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 23795.0,
+          "taux_utilisation": 0.68,
+          "surcharge": false
+        },
+        {
+          "site_id": "E11",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 12547.0,
+          "taux_utilisation": 0.358,
+          "surcharge": false
+        },
+        {
+          "site_id": "C09",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17640.0,
+          "taux_utilisation": 0.504,
+          "surcharge": false
+        },
+        {
+          "site_id": "E12",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17574.0,
+          "taux_utilisation": 0.502,
+          "surcharge": false
+        },
+        {
+          "site_id": "C10",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 15481.0,
+          "taux_utilisation": 0.442,
+          "surcharge": false
+        },
+        {
+          "site_id": "E13",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 34212.0,
+          "taux_utilisation": 0.977,
+          "surcharge": false
+        },
+        {
+          "site_id": "E14",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 10204.0,
+          "taux_utilisation": 0.292,
+          "surcharge": false
+        },
+        {
+          "site_id": "E15",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 29203.0,
+          "taux_utilisation": 0.834,
+          "surcharge": false
+        },
+        {
+          "site_id": "E16",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 9806.0,
+          "taux_utilisation": 0.28,
+          "surcharge": false
+        },
+        {
+          "site_id": "E17",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 14650.0,
+          "taux_utilisation": 0.419,
+          "surcharge": false
+        },
+        {
+          "site_id": "C12",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 14028.0,
+          "taux_utilisation": 0.401,
+          "surcharge": false
+        },
+        {
+          "site_id": "C14",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 16873.0,
+          "taux_utilisation": 0.482,
+          "surcharge": false
+        },
+        {
+          "site_id": "E18",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 24241.0,
+          "taux_utilisation": 0.693,
+          "surcharge": false
+        },
+        {
+          "site_id": "E19",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17269.0,
+          "taux_utilisation": 0.493,
+          "surcharge": false
+        },
+        {
+          "site_id": "E20",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 31991.0,
+          "taux_utilisation": 0.914,
+          "surcharge": false
+        },
+        {
+          "site_id": "E21",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17401.0,
+          "taux_utilisation": 0.497,
+          "surcharge": false
+        },
+        {
+          "site_id": "E22",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 11074.0,
+          "taux_utilisation": 0.316,
+          "surcharge": false
+        },
+        {
+          "site_id": "E23",
+          "capacite_annuelle": 260000.0,
+          "charge_affectee": 56120.0,
+          "taux_utilisation": 0.216,
+          "surcharge": false
+        },
+        {
+          "site_id": "E24",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 11939.0,
+          "taux_utilisation": 0.341,
+          "surcharge": false
+        },
+        {
+          "site_id": "E25",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 20556.0,
+          "taux_utilisation": 0.587,
+          "surcharge": false
+        },
+        {
+          "site_id": "E26",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 30157.0,
+          "taux_utilisation": 0.862,
+          "surcharge": false
+        },
+        {
+          "site_id": "E27",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 17528.0,
+          "taux_utilisation": 0.501,
+          "surcharge": false
+        },
+        {
+          "site_id": "E28",
+          "capacite_annuelle": 35000.0,
+          "charge_affectee": 44063.0,
+          "taux_utilisation": 1.259,
+          "surcharge": true
+        }
+      ],
+      "avertissement": "Résultat SIMULÉ (données réelles + hypothèses sur temps, coûts et capacités). Ce n'est pas une observation de terrain."
+    }
+  ],
+  "modele": "MCLP de base (sans capacités)",
+  "avertissement": "Comparaison SIMULÉE : communes, population, pauvreté et établissements réels ; temps de trajet, coûts, capacités et candidats = hypothèses."
+}

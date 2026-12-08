@@ -1,0 +1,82 @@
+{
+  "formule": "temps_min = max(haversine_km x detour, 1) / vitesse_kmh x 60 + 5",
+  "ecart_max_distance_km": 0.05,
+  "ecart_max_temps_min": 0.05,
+  "profils": {
+    "urbain": {
+      "vitesse_kmh": 40,
+      "detour": 1.4
+    },
+    "rural": {
+      "vitesse_kmh": 35,
+      "detour": 1.5
+    },
+    "rural_montagne": {
+      "vitesse_kmh": 28,
+      "detour": 1.7
+    }
+  },
+  "couverture_actuelle_selon_seuil": {
+    "10": 0.7096,
+    "15": 0.7342,
+    "20": 0.7803,
+    "25": 0.8548,
+    "30": 0.873,
+    "45": 0.9877
+  },
+  "monte_carlo": {
+    "tirages": 2000,
+    "multiplicateur_detour": [
+      0.85,
+      1.15
+    ],
+    "multiplicateur_vitesse": [
+      0.8,
+      1.2
+    ],
+    "seuil_minutes": 20,
+    "resultats": {
+      "Actuel": {
+        "valeur_reference": 0.7803,
+        "moyenne": 0.7771,
+        "ic95_bas": 0.7499,
+        "ic95_haut": 0.8548,
+        "population_ic95": [
+          0.7604,
+          0.8605
+        ]
+      },
+      "S1": {
+        "valeur_reference": 0.831,
+        "moyenne": 0.8278,
+        "ic95_bas": 0.8006,
+        "ic95_haut": 0.9055,
+        "population_ic95": [
+          0.8084,
+          0.9086
+        ]
+      },
+      "S2": {
+        "valeur_reference": 0.8725,
+        "moyenne": 0.8686,
+        "ic95_bas": 0.8421,
+        "ic95_haut": 0.9263,
+        "population_ic95": [
+          0.8484,
+          0.9288
+        ]
+      },
+      "S3": {
+        "valeur_reference": 0.9269,
+        "moyenne": 0.9206,
+        "ic95_bas": 0.8964,
+        "ic95_haut": 0.9635,
+        "population_ic95": [
+          0.8991,
+          0.9628
+        ]
+      }
+    },
+    "lecture": "Intervalle à 95 % des couvertures obtenues quand le détour et la vitesse varient dans les plages indiquées (incertitude des hypothèses, pas un intervalle d'échantillonnage)."
+  }
+}

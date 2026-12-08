@@ -1,0 +1,83 @@
+{
+  "checks": [
+    {
+      "check": "Page Réseau & scénarios: contenu rendu et capture réalisée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Page Tableau de bord: contenu rendu et capture réalisée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Page Diagnostic territorial: contenu rendu et capture réalisée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Page Carte géographique: contenu rendu et capture réalisée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Page ÉCLAIREUR mobile: contenu rendu et capture réalisée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Page Analyses exploratoires: contenu rendu et capture réalisée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Page SantéTwin 2030: contenu rendu et capture réalisée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Page Optimisation avancée: contenu rendu et capture réalisée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Page Simulation MCLP: contenu rendu et capture réalisée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Page Comparaison & recommandations: contenu rendu et capture réalisée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "VRP multi-véhicules: calcul OR-Tools depuis l'interface",
+      "passed": true,
+      "detail": "douar=1510303201001; erreur="
+    },
+    {
+      "check": "MILP conjoint lancé depuis les packages VRP à budget égal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SantéTwin: simulation annuelle interactive exécutée",
+      "passed": true,
+      "detail": "erreur="
+    },
+    {
+      "check": "Tableau de bord mobile sans débordement horizontal",
+      "passed": true,
+      "detail": "largeur=390"
+    },
+    {
+      "check": "Aucune exception JavaScript non gérée",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "http_errors": []
+}

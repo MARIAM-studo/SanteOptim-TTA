@@ -1,0 +1,46 @@
+rang_priorite,zone_id,zone_name,province,zone_type,population,demande_simulee,ivs_demo,temps_structure_existante_min,score_priorite,forte_vulnerabilite
+1,CH20,Mansoura,Chefchaouen,rural_montagne,13526,17640,0.717,42.0,0.769,True
+2,CH01,Amtar,Chefchaouen,rural_montagne,8568,10068,0.448,49.7,0.724,False
+3,CH22,Oued Malha,Chefchaouen,rural_montagne,12075,15481,0.671,36.9,0.687,True
+4,CH18,Laghdir,Chefchaouen,rural_montagne,6454,7924,0.558,40.1,0.668,False
+5,CH15,Derdara,Chefchaouen,rural_montagne,11276,14906,0.754,29.5,0.643,True
+6,CH13,Bni Smih,Chefchaouen,rural_montagne,13918,17036,0.55,35.6,0.612,False
+7,CH17,Iounane,Chefchaouen,rural_montagne,19494,23795,0.543,33.7,0.586,False
+8,OZ03,Bni Quolla,Ouezzane,rural,13551,16873,0.594,24.3,0.503,False
+9,OZ09,Mzefroune,Ouezzane,rural,6226,7899,0.643,22.0,0.501,True
+10,CH27,Tassift,Chefchaouen,rural_montagne,6924,8751,0.633,22.0,0.496,True
+11,CH05,Bni Ahmed Gharbia,Chefchaouen,rural_montagne,10623,13258,0.6,22.4,0.484,True
+12,OZ10,Ouannana,Ouezzane,rural,12123,15118,0.598,19.9,0.454,False
+13,CH11,Bni Salah,Chefchaouen,rural_montagne,10535,11843,0.342,30.7,0.451,False
+14,OZ01,Asjen,Ouezzane,rural,11479,14028,0.546,21.7,0.449,False
+15,CH21,Ouaouzgane,Chefchaouen,rural_montagne,12766,17574,0.868,7.1,0.441,True
+16,OZ12,Sidi Ahmed Cherif,Ouezzane,rural,7913,9769,0.572,19.5,0.436,False
+17,CH06,Bni Bouzra,Chefchaouen,rural_montagne,15888,20118,0.638,13.7,0.402,True
+18,CH09,Bni Mansour,Chefchaouen,rural_montagne,16660,22287,0.787,7.1,0.4,True
+19,OZ02,Aïn Beida,Ouezzane,rural,10368,12815,0.575,15.9,0.396,False
+20,OZ16,Zghira,Ouezzane,rural,13415,17528,0.722,6.7,0.363,True
+21,OZ04,Brikcha,Ouezzane,rural,8777,11426,0.712,6.7,0.358,True
+22,CH12,Bni Selmane,Chefchaouen,rural_montagne,21413,27690,0.694,7.1,0.354,True
+23,OZ15,Teroual,Ouezzane,rural,11673,15039,0.684,6.7,0.344,True
+24,CH24,Talambote,Chefchaouen,rural_montagne,8007,10204,0.655,7.1,0.334,True
+25,CH08,Bni Faghloum,Chefchaouen,rural_montagne,9260,11796,0.654,7.1,0.334,True
+26,CH16,Fifi,Chefchaouen,rural_montagne,6762,8468,0.609,7.1,0.311,True
+27,CH23,Steha,Chefchaouen,rural_montagne,11452,14094,0.564,7.1,0.289,False
+28,OZ13,Sidi Bousber,Ouezzane,rural,9671,11939,0.572,6.7,0.288,False
+29,OZ05,Kalaat Bouqorra,Ouezzane,rural,13999,17269,0.57,6.7,0.287,False
+30,CH04,Bni Ahmed Cherqia,Chefchaouen,rural_montagne,10800,13157,0.538,7.1,0.276,False
+31,CH19,M'Tioua,Chefchaouen,rural_montagne,10336,12547,0.529,7.1,0.271,False
+32,CH26,Tanaqoub,Chefchaouen,rural_montagne,8097,9806,0.523,7.1,0.268,False
+33,CH25,Tamorot,Chefchaouen,rural_montagne,24258,29203,0.508,7.1,0.261,False
+34,CH07,Bni Darkoul,Chefchaouen,rural_montagne,13984,16821,0.506,7.1,0.26,False
+35,CH03,Bab Taza,Chefchaouen,rural_montagne,29895,35903,0.502,7.1,0.258,False
+36,OZ17,Zoumi,Ouezzane,rural,36573,44063,0.51,6.7,0.257,False
+37,CH28,Tizgane,Chefchaouen,rural_montagne,12292,14650,0.483,7.1,0.248,False
+38,OZ07,Masmouda,Ouezzane,rural,14594,17401,0.484,6.7,0.244,False
+39,OZ08,Moqrissat,Ouezzane,rural,9413,11074,0.451,6.7,0.228,False
+40,CH10,Bni Rzine,Chefchaouen,rural_montagne,16539,19339,0.436,7.1,0.225,False
+41,OZ06,Lamjaara,Ouezzane,rural,19162,22222,0.416,6.7,0.21,False
+42,OZ14,Sidi Redouane,Ouezzane,rural,17903,20556,0.392,6.7,0.198,False
+43,CH02,Bab Berred,Chefchaouen,rural_montagne,24743,27293,0.298,7.1,0.156,False
+44,OZ11,Ouezzane,Ouezzane,urbain,57737,56120,0.025,6.5,0.012,False
+45,CH14,Chefchaouen,Chefchaouen,urbain,46168,44410,0.004,6.5,0.002,False

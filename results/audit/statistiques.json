@@ -1,0 +1,289 @@
+{
+  "descriptives": {
+    "population": {
+      "n": 45,
+      "moyenne": 15273.111,
+      "ecart_type": 10165.82,
+      "min": 6226.0,
+      "q1": 9671.0,
+      "mediane": 12123.0,
+      "q3": 16539.0,
+      "max": 57737.0,
+      "cv": 0.666,
+      "asymetrie": 2.515
+    },
+    "ipm": {
+      "n": 45,
+      "moyenne": 0.059,
+      "ecart_type": 0.023,
+      "min": 0.009,
+      "q1": 0.045,
+      "mediane": 0.061,
+      "q3": 0.07,
+      "max": 0.122,
+      "cv": 0.395,
+      "asymetrie": 0.301
+    },
+    "taux_vulnerabilite_pct": {
+      "n": 45,
+      "moyenne": 23.382,
+      "ecart_type": 6.18,
+      "min": 2.281,
+      "q1": 21.329,
+      "mediane": 23.428,
+      "q3": 26.289,
+      "max": 33.821,
+      "cv": 0.264,
+      "asymetrie": -1.51
+    },
+    "priv_eau": {
+      "n": 45,
+      "moyenne": 49.781,
+      "ecart_type": 21.082,
+      "min": 0.536,
+      "q1": 38.268,
+      "mediane": 50.934,
+      "q3": 64.921,
+      "max": 90.767,
+      "cv": 0.423,
+      "asymetrie": -0.294
+    },
+    "priv_annees_scolarite": {
+      "n": 45,
+      "moyenne": 23.206,
+      "ecart_type": 5.239,
+      "min": 9.678,
+      "q1": 20.434,
+      "mediane": 23.115,
+      "q3": 26.899,
+      "max": 35.014,
+      "cv": 0.226,
+      "asymetrie": -0.34
+    },
+    "taux_pauvrete_pct": {
+      "n": 45,
+      "moyenne": 14.741,
+      "ecart_type": 5.705,
+      "min": 2.535,
+      "q1": 11.249,
+      "mediane": 14.998,
+      "q3": 18.057,
+      "max": 30.079,
+      "cv": 0.387,
+      "asymetrie": 0.354
+    },
+    "ivs_demo": {
+      "n": 45,
+      "moyenne": 0.548,
+      "ecart_type": 0.163,
+      "min": 0.004,
+      "q1": 0.502,
+      "mediane": 0.564,
+      "q3": 0.643,
+      "max": 0.868,
+      "cv": 0.297,
+      "asymetrie": -1.369
+    },
+    "demande_simulee": {
+      "n": 45,
+      "moyenne": 18160.022,
+      "ecart_type": 10183.898,
+      "min": 7899.0,
+      "q1": 11843.0,
+      "mediane": 15118.0,
+      "q3": 20118.0,
+      "max": 56120.0,
+      "cv": 0.561,
+      "asymetrie": 1.973
+    },
+    "temps_structure_niveau2_min": {
+      "n": 45,
+      "moyenne": 14.96,
+      "ecart_type": 12.095,
+      "min": 6.5,
+      "q1": 6.7,
+      "mediane": 7.1,
+      "q3": 22.0,
+      "max": 49.7,
+      "cv": 0.808,
+      "asymetrie": 1.277
+    }
+  },
+  "comparaison_provinces": {
+    "ivs_demo": {
+      "mediane_chefchaouen": 0.554,
+      "mediane_ouezzane": 0.572,
+      "U": 248.0,
+      "z": 0.234,
+      "p_value": 0.8149,
+      "effet_r": 0.035
+    },
+    "ipm": {
+      "mediane_chefchaouen": 0.056,
+      "mediane_ouezzane": 0.065,
+      "U": 182.0,
+      "z": -1.311,
+      "p_value": 0.1899,
+      "effet_r": 0.195
+    },
+    "taux_pauvrete_pct": {
+      "mediane_chefchaouen": 13.498,
+      "mediane_ouezzane": 16.176,
+      "U": 190.0,
+      "z": -1.124,
+      "p_value": 0.2611,
+      "effet_r": 0.168
+    },
+    "temps_structure_niveau2_min": {
+      "mediane_chefchaouen": 7.1,
+      "mediane_ouezzane": 6.7,
+      "U": 355.0,
+      "z": 2.739,
+      "p_value": 0.0062,
+      "effet_r": 0.408
+    }
+  },
+  "correlations": {
+    "methode": "Spearman (rangs), p-valeur bilatérale approchée",
+    "n": 45,
+    "rho": {
+      "ipm": {
+        "ipm": 1.0,
+        "taux_vulnerabilite_pct": 0.241,
+        "priv_eau": 0.237,
+        "priv_annees_scolarite": 0.607,
+        "ivs_demo": 0.71,
+        "temps_structure_niveau2_min": 0.105,
+        "population": -0.436
+      },
+      "taux_vulnerabilite_pct": {
+        "ipm": 0.241,
+        "taux_vulnerabilite_pct": 1.0,
+        "priv_eau": 0.299,
+        "priv_annees_scolarite": 0.514,
+        "ivs_demo": 0.671,
+        "temps_structure_niveau2_min": 0.294,
+        "population": -0.019
+      },
+      "priv_eau": {
+        "ipm": 0.237,
+        "taux_vulnerabilite_pct": 0.299,
+        "priv_eau": 1.0,
+        "priv_annees_scolarite": 0.113,
+        "ivs_demo": 0.595,
+        "temps_structure_niveau2_min": 0.343,
+        "population": -0.217
+      },
+      "priv_annees_scolarite": {
+        "ipm": 0.607,
+        "taux_vulnerabilite_pct": 0.514,
+        "priv_eau": 0.113,
+        "priv_annees_scolarite": 1.0,
+        "ivs_demo": 0.756,
+        "temps_structure_niveau2_min": 0.129,
+        "population": -0.235
+      },
+      "ivs_demo": {
+        "ipm": 0.71,
+        "taux_vulnerabilite_pct": 0.671,
+        "priv_eau": 0.595,
+        "priv_annees_scolarite": 0.756,
+        "ivs_demo": 1.0,
+        "temps_structure_niveau2_min": 0.254,
+        "population": -0.345
+      },
+      "temps_structure_niveau2_min": {
+        "ipm": 0.105,
+        "taux_vulnerabilite_pct": 0.294,
+        "priv_eau": 0.343,
+        "priv_annees_scolarite": 0.129,
+        "ivs_demo": 0.254,
+        "temps_structure_niveau2_min": 1.0,
+        "population": -0.352
+      },
+      "population": {
+        "ipm": -0.436,
+        "taux_vulnerabilite_pct": -0.019,
+        "priv_eau": -0.217,
+        "priv_annees_scolarite": -0.235,
+        "ivs_demo": -0.345,
+        "temps_structure_niveau2_min": -0.352,
+        "population": 1.0
+      }
+    },
+    "p_value": {
+      "ipm": {
+        "ipm": 0.0,
+        "taux_vulnerabilite_pct": 0.1114,
+        "priv_eau": 0.1175,
+        "priv_annees_scolarite": 0.0,
+        "ivs_demo": 0.0,
+        "temps_structure_niveau2_min": 0.4912,
+        "population": 0.0028
+      },
+      "taux_vulnerabilite_pct": {
+        "ipm": 0.1114,
+        "taux_vulnerabilite_pct": 0.0,
+        "priv_eau": 0.0458,
+        "priv_annees_scolarite": 0.0003,
+        "ivs_demo": 0.0,
+        "temps_structure_niveau2_min": 0.05,
+        "population": 0.9009
+      },
+      "priv_eau": {
+        "ipm": 0.1175,
+        "taux_vulnerabilite_pct": 0.0458,
+        "priv_eau": 0.0,
+        "priv_annees_scolarite": 0.4592,
+        "ivs_demo": 0.0,
+        "temps_structure_niveau2_min": 0.0211,
+        "population": 0.153
+      },
+      "priv_annees_scolarite": {
+        "ipm": 0.0,
+        "taux_vulnerabilite_pct": 0.0003,
+        "priv_eau": 0.4592,
+        "priv_annees_scolarite": 0.0,
+        "ivs_demo": 0.0,
+        "temps_structure_niveau2_min": 0.3976,
+        "population": 0.1206
+      },
+      "ivs_demo": {
+        "ipm": 0.0,
+        "taux_vulnerabilite_pct": 0.0,
+        "priv_eau": 0.0,
+        "priv_annees_scolarite": 0.0,
+        "ivs_demo": 0.0,
+        "temps_structure_niveau2_min": 0.0928,
+        "population": 0.0205
+      },
+      "temps_structure_niveau2_min": {
+        "ipm": 0.4912,
+        "taux_vulnerabilite_pct": 0.05,
+        "priv_eau": 0.0211,
+        "priv_annees_scolarite": 0.3976,
+        "ivs_demo": 0.0928,
+        "temps_structure_niveau2_min": 0.0,
+        "population": 0.0178
+      },
+      "population": {
+        "ipm": 0.0028,
+        "taux_vulnerabilite_pct": 0.9009,
+        "priv_eau": 0.153,
+        "priv_annees_scolarite": 0.1206,
+        "ivs_demo": 0.0205,
+        "temps_structure_niveau2_min": 0.0178,
+        "population": 0.0
+      }
+    }
+  },
+  "inegalites_acces": {
+    "gini_temps_pondere_population": 0.374,
+    "temps_moyen_communes_tres_vulnerables": 15.7,
+    "temps_moyen_autres_communes": 14.6,
+    "spearman_vulnerabilite_temps": {
+      "rho": 0.254,
+      "p_value": 0.0928
+    }
+  }
+}
